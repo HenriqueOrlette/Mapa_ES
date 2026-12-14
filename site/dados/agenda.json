@@ -1,0 +1,5083 @@
+{
+ "coletadoEm": "2026-12-14",
+ "lugares": {
+  "sesc-gloria": {
+   "nome": "Sesc Glória",
+   "cidade": "Vitória",
+   "bairro": "Centro",
+   "endereco": "Av. Jerônimo Monteiro, 428",
+   "lat": -20.32076,
+   "lon": -40.335328,
+   "precisao": "exata",
+   "tipo": "cinema",
+   "instagram": [
+    "sesc.es.oficial"
+   ],
+   "foto": {
+    "arquivo": "sesc-gloria",
+    "legenda": "O prédio do antigo Teatro Glória, no Centro",
+    "autor": "Rafael Deminicis, 2022",
+    "licenca": "CC BY-SA 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Sesc_Gl%C3%B3ria_Centro_de_Vit%C3%B3ria.jpg"
+   }
+  },
+  "theatro-carlos-gomes": {
+   "nome": "Theatro Carlos Gomes",
+   "cidade": "Vitória",
+   "bairro": "Centro",
+   "endereco": "R. Barão de Itapemirim, 232",
+   "lat": -20.3196835,
+   "lon": -40.3350956,
+   "precisao": "exata",
+   "tipo": "teatro",
+   "instagram": [
+    "theatrocarlosgomes.es"
+   ],
+   "foto": {
+    "arquivo": "theatro-carlos-gomes",
+    "legenda": "A fachada do teatro",
+    "autor": "Vitor Jubini/MTur, 2018",
+    "licenca": "domínio público",
+    "pagina": "https://commons.wikimedia.org/wiki/File:VitorJubini_TheatroCarlosGomes_Vitoria_ES_(40282600414).jpg"
+   }
+  },
+  "maes": {
+   "nome": "Museu de Arte do ES (MAES)",
+   "cidade": "Vitória",
+   "bairro": "Centro",
+   "endereco": "Av. Jerônimo Monteiro, 631",
+   "lat": -20.320015,
+   "lon": -40.334408,
+   "precisao": "exata",
+   "tipo": "exposicao",
+   "instagram": [
+    "maesmuseu"
+   ],
+   "foto": {
+    "arquivo": "maes",
+    "legenda": "A fachada do museu",
+    "autor": "Paul R. Burley, 2019",
+    "licenca": "CC BY-SA 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Museu_de_Arte_do_Esp%C3%ADrito_Santo_Vit%C3%B3ria_2019-4236.jpg"
+   }
+  },
+  "cais-das-artes": {
+   "nome": "Cais das Artes",
+   "cidade": "Vitória",
+   "bairro": "Enseada do Suá",
+   "endereco": "R. Judite Maria Tovar Varejão, s/n",
+   "lat": -20.317859,
+   "lon": -40.291863,
+   "precisao": "exata",
+   "tipo": "exposicao",
+   "instagram": [
+    "caisdasartes.es"
+   ],
+   "foto": {
+    "arquivo": "cais-das-artes",
+    "legenda": "O prédio ainda em obras, em 2011",
+    "autor": "Gabriel de Andrade Fernandes, 2011",
+    "licenca": "CC BY-SA 2.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Mendes_da_rocha;_cais_das_artes_(em_constru%C3%A7%C3%A3o)_(6154003948).jpg"
+   }
+  },
+  "praca-costa-pereira": {
+   "nome": "Praça Costa Pereira",
+   "cidade": "Vitória",
+   "bairro": "Centro",
+   "endereco": "Praça Costa Pereira",
+   "lat": -20.320019,
+   "lon": -40.335463,
+   "precisao": "exata",
+   "tipo": "musica",
+   "foto": {
+    "arquivo": "praca-costa-pereira",
+    "legenda": "A praça vista do alto",
+    "autor": "Rafael Deminicis, 2024",
+    "licenca": "CC BY 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by/4.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Pra%C3%A7a_Costa_Pereira_Centro_Hist%C3%B3rico_de_Vit%C3%B3ria_ES_2.jpg"
+   }
+  },
+  "palacio-sonia-cabral": {
+   "nome": "Palácio Sônia Cabral",
+   "cidade": "Vitória",
+   "bairro": "Centro",
+   "endereco": "R. São Gonçalo",
+   "lat": -20.3207522,
+   "lon": -40.3390835,
+   "precisao": "exata",
+   "tipo": "teatro",
+   "instagram": [
+    "soniacabral.es"
+   ],
+   "foto": {
+    "arquivo": "palacio-sonia-cabral",
+    "legenda": "A fachada do palácio",
+    "autor": "Rafael Deminicis, 2022",
+    "licenca": "CC BY-SA 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_S%C3%B4nia_Cabral_4_(c%C3%B3digo_E03).jpg"
+   }
+  },
+  "pib-vitoria": {
+   "nome": "Primeira Igreja Batista",
+   "cidade": "Vitória",
+   "bairro": "Centro",
+   "endereco": "Av. Marechal Mascarenhas de Moraes, 595",
+   "lat": -20.3204406,
+   "lon": -40.3296312,
+   "precisao": "exata",
+   "tipo": "musica",
+   "instagram": [
+    "pibvitoriaoficial"
+   ],
+   "foto": {
+    "arquivo": "pib-vitoria",
+    "legenda": "A igreja vista do alto, na avenida beira-mar",
+    "autor": "Sturm, 2022",
+    "licenca": "CC BY-SA 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Vitoria,_Espirito_Santo_by_Sturm_(Aug_2022)_046.jpg"
+   }
+  },
+  "dionisio-rosendo": {
+   "nome": "Rua Dionísio Rosendo, 120",
+   "cidade": "Vitória",
+   "bairro": "Centro",
+   "endereco": "R. Dionísio Rosendo, 120",
+   "lat": -20.3202893,
+   "lon": -40.3371533,
+   "precisao": "exata",
+   "tipo": "festa",
+   "foto": {
+    "arquivo": "dionisio-rosendo",
+    "legenda": "A casa, na Cidade Alta",
+    "autor": "Paul R. Burley, 2019",
+    "licenca": "CC BY-SA 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Rua_Dion%C3%ADsio_Rosendo_120_Vit%C3%B3ria_Esp%C3%ADrito_Santo_2019-3887.jpg"
+   }
+  },
+  "recreio-dos-olhos": {
+   "nome": "Recreio dos Olhos",
+   "cidade": "Vitória",
+   "bairro": "Tabuazeiro",
+   "endereco": "Av. Coronel José Martins de Figueiredo, 575",
+   "lat": -20.2953665,
+   "lon": -40.3209374,
+   "precisao": "exata",
+   "tipo": "musica",
+   "instagram": [
+    "recreiodosolhos"
+   ]
+  },
+  "oasis": {
+   "nome": "Oásis Beach Club",
+   "cidade": "Vitória",
+   "bairro": "Jardim Camburi",
+   "endereco": "Av. Dante Michelini, 3810",
+   "lat": -20.2678298,
+   "lon": -40.27149,
+   "precisao": "exata",
+   "tipo": "festa",
+   "instagram": [
+    "oasisbeachclubvix"
+   ],
+   "foto": {
+    "arquivo": "oasis",
+    "legenda": "a Praia de Camburi",
+    "arredores": true,
+    "autor": "Tedd Santana, 2018",
+    "licenca": "CC BY-SA 2.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cenas_de_Camburi_(47013918624).jpg"
+   }
+  },
+  "clube-a": {
+   "nome": "Clube A",
+   "cidade": "Vitória",
+   "bairro": "Praia do Canto",
+   "endereco": "R. Joaquim Lírio, 841",
+   "lat": -20.2947511,
+   "lon": -40.2912133,
+   "precisao": "exata",
+   "tipo": "festa",
+   "instagram": [
+    "clubea.vix"
+   ],
+   "foto": {
+    "arquivo": "clube-a",
+    "legenda": "barcos na Praia do Canto",
+    "arredores": true,
+    "autor": "Vitor Jubini/MTur, 2018",
+    "licenca": "domínio público",
+    "pagina": "https://commons.wikimedia.org/wiki/File:VitorJubini_PraiaDoCanto_Vitoria_ES_(40950284602).jpg"
+   }
+  },
+  "teatro-campaneli": {
+   "nome": "Teatro Campaneli",
+   "cidade": "Vitória",
+   "bairro": "Enseada do Suá",
+   "endereco": "R. Luiz Gonzáles Alvarado, 64",
+   "lat": -20.3168056,
+   "lon": -40.2931983,
+   "precisao": "exata",
+   "tipo": "teatro",
+   "foto": {
+    "arquivo": "teatro-campaneli",
+    "legenda": "barcos de pesca na Enseada do Suá",
+    "arredores": true,
+    "autor": "jsilvares, 2014",
+    "licenca": "CC BY 3.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by/3.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Enseada_do_Su%C3%A1,_Vit%C3%B3ria_-_ES,_Brazil_-_panoramio_(3).jpg"
+   }
+  },
+  "motor-rockers": {
+   "nome": "Motor Rockers",
+   "cidade": "Vitória",
+   "bairro": "Praia do Canto",
+   "endereco": "R. João da Cruz, 241",
+   "lat": -20.2953208,
+   "lon": -40.2927896,
+   "precisao": "exata",
+   "tipo": "musica",
+   "instagram": [
+    "motor_rockers"
+   ],
+   "foto": {
+    "arquivo": "motor-rockers",
+    "legenda": "a Praia do Canto vista do alto",
+    "arredores": true,
+    "autor": "Ajmcbarreto, 2023",
+    "licenca": "CC BY-SA 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Praia_do_Canto_e_arredores_-_04.jpg"
+   }
+  },
+  "fluente": {
+   "nome": "Fluente Culture Club",
+   "cidade": "Vitória",
+   "bairro": "Jardim da Penha",
+   "endereco": "Av. Saturnino Rangel Mauro, 505",
+   "lat": -20.2909023,
+   "lon": -40.2936045,
+   "precisao": "exata",
+   "tipo": "festa",
+   "instagram": [
+    "fluentecultureclub"
+   ],
+   "foto": {
+    "arquivo": "fluente",
+    "legenda": "o Canal de Camburi",
+    "arredores": true,
+    "autor": "Vilamir Azevedo, 2014",
+    "licenca": "CC BY-SA 3.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Canal_de_Camburi_-_Praia_do_Canto,_Vit%C3%B3ria-ES_Brasil_-_panoramio.jpg"
+   }
+  },
+  "bolt": {
+   "nome": "Bolt",
+   "cidade": "Vitória",
+   "bairro": "Jardim da Penha",
+   "endereco": "R. Darcy Grijó, 20",
+   "lat": -20.2798861,
+   "lon": -40.301164,
+   "precisao": "exata",
+   "tipo": "festa",
+   "instagram": [
+    "boltredux"
+   ]
+  },
+  "sesc-vila-velha": {
+   "nome": "Sesc Vila Velha",
+   "cidade": "Vila Velha",
+   "bairro": "Nossa Senhora da Penha",
+   "endereco": "R. José Eugênio, 30",
+   "lat": -20.352122,
+   "lon": -40.325983,
+   "precisao": "rua",
+   "tipo": "musica",
+   "instagram": [
+    "sesc.es.oficial"
+   ]
+  },
+  "joker": {
+   "nome": "Joker Comedy Bar",
+   "cidade": "Vila Velha",
+   "bairro": "Centro",
+   "endereco": "R. Cabo Aylson Simões, 584",
+   "lat": -20.3368269,
+   "lon": -40.29444,
+   "precisao": "exata",
+   "tipo": "teatro",
+   "instagram": [
+    "jokercomedybar"
+   ],
+   "foto": {
+    "arquivo": "joker",
+    "legenda": "o Parque Duque de Caxias, no Centro de Vila Velha",
+    "arredores": true,
+    "autor": "HVL, 2026",
+    "licenca": "CC BY-SA 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Vista_do_Teatro_Municipal_%C3%89lio_de_Almeida_Vianna_no_Parque_Urbano_Duque_de_Caxias,_Vila_Velha_ES.jpg"
+   }
+  },
+  "cineteatro-das-artes": {
+   "nome": "Cineteatro das Artes",
+   "cidade": "Vila Velha",
+   "bairro": "Centro",
+   "endereco": "Av. Jerônimo Monteiro, 1690",
+   "lat": -20.3354287,
+   "lon": -40.2982756,
+   "precisao": "exata",
+   "tipo": "teatro",
+   "instagram": [
+    "cineteatrodasartes"
+   ]
+  },
+  "shopping-praia-da-costa": {
+   "nome": "Shopping Praia da Costa",
+   "cidade": "Vila Velha",
+   "bairro": "Praia da Costa",
+   "endereco": "Av. Dr. Olívio Lira, 353",
+   "lat": -20.3419517,
+   "lon": -40.2887568,
+   "precisao": "exata",
+   "tipo": "exposicao",
+   "instagram": [
+    "shoppingpraiadacosta"
+   ],
+   "foto": {
+    "arquivo": "shopping-praia-da-costa",
+    "legenda": "O cinema do shopping",
+    "autor": "Ajmcbarreto, 2023",
+    "licenca": "CC BY 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by/4.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Kinoplex_Praia_da_Costa_-_01.jpg"
+   }
+  },
+  "bolsao-moreno": {
+   "nome": "Bolsão do Moreno",
+   "cidade": "Vila Velha",
+   "bairro": "Praia da Costa",
+   "endereco": "R. João Joaquim da Mota",
+   "lat": -20.3306062,
+   "lon": -40.2768982,
+   "precisao": "exata",
+   "tipo": "festa",
+   "instagram": [
+    "castanheiras360"
+   ],
+   "foto": {
+    "arquivo": "bolsao-moreno",
+    "legenda": "a Praia da Costa vista do mar",
+    "arredores": true,
+    "autor": "IRegiões Brasil, 2015",
+    "licenca": "CC BY 3.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by/3.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Praia_da_Costa,_Vila_Velha_-_ES,_Brazil_-_panoramio.jpg"
+   }
+  },
+  "batista-itaparica": {
+   "nome": "Igreja Batista em Itaparica",
+   "cidade": "Vila Velha",
+   "bairro": "Praia de Itaparica",
+   "endereco": "Av. Saturnino Rangel Mauro, 105",
+   "lat": -20.3573047,
+   "lon": -40.2949168,
+   "precisao": "exata",
+   "tipo": "teatro",
+   "instagram": [
+    "pibitaparica"
+   ]
+  },
+  "praca-dos-bentos": {
+   "nome": "Praça da Ilha dos Bentos",
+   "cidade": "Vila Velha",
+   "bairro": "Ilha dos Bentos",
+   "endereco": "Av. Sérgio Cardoso, 911",
+   "lat": -20.3682812,
+   "lon": -40.3155079,
+   "precisao": "exata",
+   "tipo": "samba",
+   "instagram": [
+    "sambadosbentos"
+   ]
+  },
+  "the-bank": {
+   "nome": "The Bank",
+   "cidade": "Vila Velha",
+   "bairro": "Itaparica",
+   "endereco": "R. Itabaiana, 32",
+   "lat": -20.380601,
+   "lon": -40.308894,
+   "precisao": "exata",
+   "tipo": "festa"
+  },
+  "correria": {
+   "nome": "Correria Music Bar",
+   "cidade": "Vila Velha",
+   "bairro": "Praia de Itaparica",
+   "endereco": "Av. Estudante José Júlio de Souza, 740",
+   "lat": -20.3857389,
+   "lon": -40.3116868,
+   "precisao": "exata",
+   "tipo": "festa",
+   "instagram": [
+    "correriamusicbar"
+   ],
+   "foto": {
+    "arquivo": "correria",
+    "legenda": "a avenida da praia, a mesma do bar",
+    "arredores": true,
+    "autor": "HVL, 2025",
+    "licenca": "CC BY 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by/4.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ciclofaixa_na_Avenida_Jos%C3%A9_J%C3%BAlio_de_Souza,_Vila_Velha_ES.JPG"
+   }
+  },
+  "arautos": {
+   "nome": "Arautos do Evangelho",
+   "cidade": "Cariacica",
+   "bairro": "Nova Campo Grande",
+   "endereco": "R. Princesa Isabel, 1041",
+   "lat": -20.3311187,
+   "lon": -40.4554271,
+   "precisao": "exata",
+   "tipo": "teatro",
+   "instagram": [
+    "arautos_espiritosanto"
+   ]
+  },
+  "sesc-aracruz": {
+   "nome": "Teatro Sesc Aracruz",
+   "cidade": "Aracruz",
+   "bairro": "Centro",
+   "endereco": "R. Professor Lobo, 650",
+   "lat": -19.823955,
+   "lon": -40.269838,
+   "precisao": "exata",
+   "tipo": "musica",
+   "instagram": [
+    "sesc.es.oficial"
+   ]
+  },
+  "sesc-linhares": {
+   "nome": "Teatro Sesc Linhares",
+   "cidade": "Linhares",
+   "bairro": "Colina",
+   "endereco": "R. Augusto Calmon, 1907",
+   "lat": -19.394065,
+   "lon": -40.068646,
+   "precisao": "exata",
+   "tipo": "musica",
+   "instagram": [
+    "sesc.es.oficial"
+   ]
+  },
+  "solarium": {
+   "nome": "Solarium Cerimonial",
+   "cidade": "Linhares",
+   "bairro": "Araçá",
+   "endereco": "Av. Santos Dumont, 190",
+   "lat": -19.3988911,
+   "lon": -40.0560885,
+   "precisao": "exata",
+   "tipo": "teatro",
+   "instagram": [
+    "cerimonialsolarium"
+   ]
+  },
+  "imperador": {
+   "nome": "Ilha do Imperador",
+   "cidade": "Linhares",
+   "bairro": "ES-358",
+   "endereco": "ES-358",
+   "lat": -19.3461389,
+   "lon": -39.8942222,
+   "precisao": "exata",
+   "tipo": "festa"
+  },
+  "sesc-sao-mateus": {
+   "nome": "Sesc São Mateus",
+   "cidade": "São Mateus",
+   "bairro": "Ideal",
+   "endereco": "R. Cel. Constantino Cunha, 1738",
+   "lat": -18.715586,
+   "lon": -39.8473,
+   "precisao": "exata",
+   "tipo": "exposicao",
+   "instagram": [
+    "sesc.es.oficial"
+   ]
+  },
+  "planet-rock": {
+   "nome": "Planet Rock Pub",
+   "cidade": "São Mateus",
+   "bairro": "Guriri Norte",
+   "endereco": "Av. Esbertalina Barbosa Damiani, 282",
+   "lat": -18.7359148,
+   "lon": -39.7508492,
+   "precisao": "exata",
+   "tipo": "musica",
+   "instagram": [
+    "planetrockpubguriri"
+   ]
+  },
+  "guriri": {
+   "nome": "Guriri",
+   "cidade": "São Mateus",
+   "bairro": "Guriri",
+   "endereco": "Av. Governador Eurico Vieira de Rezende",
+   "lat": -18.7295589,
+   "lon": -39.7845104,
+   "precisao": "bairro",
+   "tipo": "musica",
+   "foto": {
+    "arquivo": "guriri",
+    "legenda": "O calçadão da praia, em 2007",
+    "autor": "Thiago MTB, 2007",
+    "licenca": "CC BY 3.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by/3.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cal%C3%A7ad%C3%A3o_de_Guriri_2.jpg"
+   }
+  },
+  "forro-da-padaria": {
+   "nome": "Forró da Padaria",
+   "cidade": "Conceição da Barra",
+   "bairro": "Itaúnas",
+   "endereco": "R. Lionório Lisboa Vasconcelos, 120",
+   "lat": -18.4192746,
+   "lon": -39.7101641,
+   "precisao": "exata",
+   "tipo": "musica",
+   "instagram": [
+    "forrodapadariaitaunas"
+   ],
+   "foto": {
+    "arquivo": "forro-da-padaria",
+    "legenda": "O bar, na vila de Itaúnas",
+    "autor": "Rafael Deminicis, 2023",
+    "licenca": "CC BY 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by/4.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Bar_de_festividades_do_forr%C3%B3_tracional_de_Ita%C3%BAnas_Concei%C3%A7%C3%A3o_da_Barra_1.jpg"
+   }
+  },
+  "buraco-do-tatu": {
+   "nome": "Buraco do Tatu",
+   "cidade": "Conceição da Barra",
+   "bairro": "Itaúnas",
+   "endereco": "R. Ítalo Vasconcelos, 49",
+   "lat": -18.4188708,
+   "lon": -39.7101409,
+   "precisao": "exata",
+   "tipo": "festa",
+   "instagram": [
+    "buracodotatuitaunas"
+   ],
+   "foto": {
+    "arquivo": "buraco-do-tatu",
+    "legenda": "placas na vila de Itaúnas",
+    "arredores": true,
+    "autor": "Rafael Deminicis, 2023",
+    "licenca": "CC BY 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by/4.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Bar_de_festividades_do_forr%C3%B3_tracional_de_Ita%C3%BAnas_Concei%C3%A7%C3%A3o_da_Barra_8.jpg"
+   }
+  },
+  "campo-itaunas": {
+   "nome": "Campo de Futebol de Itaúnas",
+   "cidade": "Conceição da Barra",
+   "bairro": "Itaúnas",
+   "endereco": "R. Teófilo Cabral da Silva",
+   "lat": -18.4209195,
+   "lon": -39.7094017,
+   "precisao": "exata",
+   "tipo": "musica",
+   "instagram": [
+    "buracodotatuitaunas"
+   ],
+   "foto": {
+    "arquivo": "campo-itaunas",
+    "legenda": "o tronco de pequi-vinagreiro, na vila",
+    "arredores": true,
+    "autor": "Rafael Deminicis, 2023",
+    "licenca": "CC BY 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by/4.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Pequi_Vinagrero_vila_de_Ita%C3%BAnas_Concei%C3%A7%C3%A3o_da_Barra_ES_1.jpg"
+   }
+  },
+  "nalapa": {
+   "nome": "Nalapa Bar",
+   "cidade": "Cachoeiro de Itapemirim",
+   "bairro": "Jardim Itapemirim",
+   "endereco": "R. Domingos Alcino Dadalto, 328",
+   "lat": -20.8562227,
+   "lon": -41.1509205,
+   "precisao": "exata",
+   "tipo": "festa",
+   "instagram": [
+    "nalapabar"
+   ]
+  },
+  "sportbar-442": {
+   "nome": "442 Sportbar",
+   "cidade": "Cachoeiro de Itapemirim",
+   "bairro": "Independência",
+   "endereco": "R. Idelfonso Viana, 37",
+   "lat": -20.8491626,
+   "lon": -41.1088154,
+   "precisao": "exata",
+   "tipo": "festa"
+  },
+  "mestre-domingos": {
+   "nome": "Casa de Mestre Domingos",
+   "cidade": "Guarapari",
+   "bairro": "Praia do Morro",
+   "endereco": "Praia do Morro",
+   "lat": -20.651166,
+   "lon": -40.485051,
+   "precisao": "bairro",
+   "tipo": "tradicao"
+  },
+  "trancoso": {
+   "nome": "Pousada e Restaurante Trancoso",
+   "cidade": "Guarapari",
+   "bairro": "Praia de Setiba",
+   "endereco": "Av. Manoel Rodrigues Pinheiro, 54",
+   "lat": -20.6322802,
+   "lon": -40.4413428,
+   "precisao": "exata",
+   "tipo": "festa",
+   "instagram": [
+    "pousadatrancoso"
+   ],
+   "foto": {
+    "arquivo": "trancoso",
+    "legenda": "a Praia de Setiba",
+    "arredores": true,
+    "autor": "HVL, 2025",
+    "licenca": "CC BY 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by/4.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Praia_de_Setiba,_Guarapari_ES.JPG"
+   }
+  },
+  "cais-7": {
+   "nome": "Cais 7",
+   "cidade": "Guarapari",
+   "bairro": "Centro",
+   "endereco": "R. Domingos Jório Filho",
+   "lat": -20.6658144,
+   "lon": -40.4943289,
+   "precisao": "exata",
+   "tipo": "festa",
+   "instagram": [
+    "cais7guarapari"
+   ],
+   "foto": {
+    "arquivo": "cais-7",
+    "legenda": "a antiga Matriz de Guarapari",
+    "arredores": true,
+    "autor": "José Luiz Pizzol, 2015",
+    "licenca": "CC BY-SA 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Guarapari-ES-Brasil_Igreja_Nossa_Senhora_da_Concei%C3%A7%C3%A3o._Vista_frontal.jpg"
+   }
+  },
+  "bar-da-zilda": {
+   "nome": "Bar da Zilda",
+   "cidade": "Vitória",
+   "bairro": "Centro",
+   "endereco": "R. Maria Saraiva, 30",
+   "lat": -20.316361,
+   "lon": -40.337518,
+   "precisao": "exata",
+   "tipo": "samba",
+   "instagram": [
+    "bardazilda",
+    "panelaezildaconvidam"
+   ],
+   "foto": {
+    "arquivo": "bar-da-zilda",
+    "legenda": "ensaio na quadra da Unidos da Piedade",
+    "arredores": true,
+    "autor": "Rafael Deminicis, 2024",
+    "licenca": "CC BY 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by/4.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Quadra_da_Escola_de_Samba_Unidos_da_Piedade_Morro_da_Piedade_Vit%C3%B3ria_ES_3.jpg"
+   }
+  },
+  "casa-de-bamba": {
+   "nome": "Casa de Bamba",
+   "cidade": "Vitória",
+   "bairro": "Centro",
+   "endereco": "R. Gama Rosa, 154",
+   "lat": -20.318852,
+   "lon": -40.3378216,
+   "precisao": "exata",
+   "tipo": "samba",
+   "instagram": [
+    "casadebambavix"
+   ],
+   "nota": "Música de terça a sábado, das 18h à meia-noite.",
+   "foto": {
+    "arquivo": "casa-de-bamba",
+    "legenda": "A casa, na Rua Gama Rosa",
+    "autor": "Rafael Deminicis, 2022",
+    "licenca": "CC BY-SA 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Edificio_Centro_2_(c%C3%B3digo_I115).jpg"
+   }
+  },
+  "bar-do-nei": {
+   "nome": "Bar do Nei",
+   "cidade": "Vitória",
+   "bairro": "Centro",
+   "endereco": "R. Sete de Setembro, 251",
+   "lat": -20.317874,
+   "lon": -40.337073,
+   "precisao": "exata",
+   "tipo": "samba",
+   "instagram": [
+    "bardonei3"
+   ],
+   "foto": {
+    "arquivo": "bar-do-nei",
+    "legenda": "uma alfaiataria da Rua Sete, em 2016",
+    "arredores": true,
+    "autor": "jsilvares, 2016",
+    "licenca": "CC BY 3.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by/3.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Rua_sete_-_panoramio.jpg"
+   }
+  },
+  "mar-e-terra": {
+   "nome": "Mar e Terra",
+   "cidade": "Vitória",
+   "bairro": "Santo Antônio",
+   "endereco": "Av. Dário Lourenço de Souza, 1131",
+   "lat": -20.311957,
+   "lon": -40.358361,
+   "precisao": "rua",
+   "tipo": "samba"
+  },
+  "gordinho-sambao": {
+   "nome": "Gordinho Sambão",
+   "cidade": "Vitória",
+   "bairro": "Mário Cypreste",
+   "endereco": "Av. Dário Lourenço de Souza",
+   "lat": -20.317674,
+   "lon": -40.357922,
+   "precisao": "rua",
+   "tipo": "samba",
+   "instagram": [
+    "gordinhosambao"
+   ],
+   "foto": {
+    "arquivo": "gordinho-sambao",
+    "legenda": "o Sambão do Povo, passarela das escolas de samba",
+    "arredores": true,
+    "autor": "Rafael Deminicis, 2022",
+    "licenca": "CC BY-SA 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Samb%C3%A3o_do_Povo_Vit%C3%B3ria_ES_2.jpg"
+   }
+  },
+  "novo-imperio": {
+   "nome": "Botequim da Novo Império",
+   "cidade": "Vitória",
+   "bairro": "Caratoíra",
+   "endereco": "Av. Santo Antônio, 225",
+   "lat": -20.317484,
+   "lon": -40.352008,
+   "precisao": "exata",
+   "tipo": "samba",
+   "instagram": [
+    "novoimperio"
+   ]
+  },
+  "bar-do-gordao": {
+   "nome": "Bar do Gordão",
+   "cidade": "Vitória",
+   "bairro": "Maruípe",
+   "endereco": "Av. Adolfo Cassoli, 280",
+   "lat": -20.293323,
+   "lon": -40.314285,
+   "precisao": "rua",
+   "tipo": "samba"
+  },
+  "gordinho-praia-do-canto": {
+   "nome": "Gordinho Praia do Canto",
+   "cidade": "Vitória",
+   "bairro": "Praia do Canto",
+   "endereco": "R. Joaquim Lírio, 823",
+   "lat": -20.294871,
+   "lon": -40.291388,
+   "precisao": "exata",
+   "tipo": "samba",
+   "instagram": [
+    "gordinhopraiadocanto"
+   ]
+  },
+  "mae-joana": {
+   "nome": "Mãe Joana Botequim",
+   "cidade": "Vitória",
+   "bairro": "Jardim Camburi",
+   "endereco": "Av. Dante Michelini, 4740",
+   "lat": -20.2656,
+   "lon": -40.264974,
+   "precisao": "exata",
+   "tipo": "samba",
+   "instagram": [
+    "maejoanabotequim"
+   ],
+   "foto": {
+    "arquivo": "mae-joana",
+    "legenda": "fim de tarde em Jardim Camburi",
+    "arredores": true,
+    "autor": "Tedd Santana, 2019",
+    "licenca": "CC BY-SA 2.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Entardecer_em_Camburi_(46885945494).jpg"
+   }
+  },
+  "bar-dos-coroas": {
+   "nome": "Bar dos Coroas",
+   "cidade": "Vitória",
+   "bairro": "Jardim da Penha",
+   "endereco": "R. Dr. Antônio Basílio, 385",
+   "lat": -20.28407,
+   "lon": -40.298746,
+   "precisao": "rua",
+   "tipo": "samba"
+  },
+  "garrafeiros": {
+   "nome": "Garrafeiros Botequim",
+   "cidade": "Vila Velha",
+   "bairro": "Praia de Itaparica",
+   "endereco": "R. Dr. Gilson Santos, 3",
+   "lat": -20.369198,
+   "lon": -40.302403,
+   "precisao": "rua",
+   "tipo": "samba",
+   "instagram": [
+    "garrafeiros.botequim"
+   ],
+   "foto": {
+    "arquivo": "garrafeiros",
+    "legenda": "a Praia de Itaparica",
+    "arredores": true,
+    "autor": "HVL, 2025",
+    "licenca": "CC BY 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by/4.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Praia_de_Itaparica,_Vila_Velha_ES.JPG"
+   }
+  },
+  "defumes": {
+   "nome": "Defume's Bar e Botequim",
+   "cidade": "Vila Velha",
+   "bairro": "Jardim Marilândia",
+   "endereco": "R. Demétrio Ribeiro, 28",
+   "lat": -20.360794,
+   "lon": -40.355013,
+   "precisao": "rua",
+   "tipo": "samba"
+  },
+  "cola-que-e-sucesso": {
+   "nome": "Associação da Ilha dos Bentos",
+   "cidade": "Vila Velha",
+   "bairro": "Ilha dos Bentos",
+   "endereco": "Ilha dos Bentos",
+   "lat": -20.369746,
+   "lon": -40.315021,
+   "precisao": "bairro",
+   "tipo": "samba"
+  },
+  "samba-e-resenha": {
+   "nome": "Samba e Resenha",
+   "cidade": "Cariacica",
+   "bairro": "Campo Grande",
+   "endereco": "R. Francisco Alves, 354",
+   "lat": -20.343321,
+   "lon": -40.387604,
+   "precisao": "rua",
+   "tipo": "samba",
+   "instagram": [
+    "sambaeresenhaofc"
+   ],
+   "foto": {
+    "arquivo": "samba-e-resenha",
+    "legenda": "o comércio de Campo Grande",
+    "arredores": true,
+    "autor": "altair mendes, 2010",
+    "licenca": "CC BY-SA 3.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:AMR-CARIACICA_CAMPOGRANDECARIACICA-_RUA_DE_CAMPO_GRANDE_-_panoramio.jpg"
+   }
+  },
+  "migue-botequim": {
+   "nome": "Migué Botequim",
+   "cidade": "Cariacica",
+   "bairro": "Tucum",
+   "endereco": "Rod. Governador José Sette, 6898",
+   "lat": -20.317451,
+   "lon": -40.384689,
+   "precisao": "bairro",
+   "tipo": "samba",
+   "instagram": [
+    "miguebotequim"
+   ]
+  },
+  "bar-do-paulista": {
+   "nome": "Bar do Paulista",
+   "cidade": "Serra",
+   "bairro": "Manguinhos",
+   "endereco": "R. Amaranto, s/n",
+   "lat": -20.2026959,
+   "lon": -40.2166628,
+   "precisao": "exata",
+   "tipo": "samba",
+   "instagram": [
+    "do_paulista"
+   ]
+  },
+  "horto-de-maruipe": {
+   "nome": "Horto de Maruípe",
+   "cidade": "Vitória",
+   "bairro": "Maruípe",
+   "endereco": "Av. Maruípe",
+   "lat": -20.294904,
+   "lon": -40.312333,
+   "precisao": "exata",
+   "tipo": "rima",
+   "instagram": [
+    "batalhadoestacionamento"
+   ]
+  },
+  "ilha-do-principe": {
+   "nome": "Portal do Príncipe",
+   "cidade": "Vitória",
+   "bairro": "Ilha do Príncipe",
+   "endereco": "Portal do Príncipe",
+   "lat": -20.323131,
+   "lon": -40.350825,
+   "precisao": "bairro",
+   "tipo": "rima",
+   "instagram": [
+    "batalhadon9v"
+   ]
+  },
+  "atlantica-parque": {
+   "nome": "Atlântica Parque",
+   "cidade": "Vitória",
+   "bairro": "Jardim Camburi",
+   "endereco": "Atlântica Parque",
+   "lat": -20.265454,
+   "lon": -40.263071,
+   "precisao": "exata",
+   "tipo": "rima",
+   "instagram": [
+    "bdatlantica"
+   ],
+   "foto": {
+    "arquivo": "atlantica-parque",
+    "legenda": "Fim de tarde no Atlântica Parque",
+    "autor": "Tedd Santana, 2019",
+    "licenca": "CC BY-SA 2.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Entardecer_em_Camburi_(40643664643).jpg"
+   }
+  },
+  "praca-do-ifes": {
+   "nome": "Praça do Ifes",
+   "cidade": "Vitória",
+   "bairro": "Jucutuquara",
+   "endereco": "Av. Vitória",
+   "lat": -20.310092,
+   "lon": -40.318923,
+   "precisao": "exata",
+   "tipo": "rima",
+   "instagram": [
+    "batalhadayinyang"
+   ]
+  },
+  "praca-da-garoto": {
+   "nome": "Praça da Garoto",
+   "cidade": "Vila Velha",
+   "bairro": "Glória",
+   "endereco": "Praça Meyerfreund, R. Mte. Gomes, 14",
+   "lat": -20.337234,
+   "lon": -40.308298,
+   "precisao": "exata",
+   "tipo": "rima",
+   "instagram": [
+    "batalhadagloriaoficial"
+   ],
+   "foto": {
+    "arquivo": "praca-da-garoto",
+    "legenda": "os batons gigantes da fábrica da Garoto",
+    "arredores": true,
+    "autor": "HVL, 2026",
+    "licenca": "CC BY 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by/4.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Batons_gigantes_em_frente_%C3%A0_loja_da_Garoto,_Vila_Velha_ES.JPG"
+   }
+  },
+  "campo-do-normilhao": {
+   "nome": "Campo do Normilhão",
+   "cidade": "Vila Velha",
+   "bairro": "Normília da Cunha",
+   "endereco": "R. Santos Dumont, 233",
+   "lat": -20.448594,
+   "lon": -40.353818,
+   "precisao": "bairro",
+   "tipo": "rima"
+  },
+  "praca-de-itaciba": {
+   "nome": "Praça de Itacibá",
+   "cidade": "Cariacica",
+   "bairro": "Itacibá",
+   "endereco": "Praça de Itacibá",
+   "lat": -20.323009,
+   "lon": -40.375192,
+   "precisao": "exata",
+   "tipo": "rima",
+   "instagram": [
+    "batalhadanavalha"
+   ]
+  },
+  "praca-castelo-branco": {
+   "nome": "Praça de Castelo Branco",
+   "cidade": "Cariacica",
+   "bairro": "Castelo Branco",
+   "endereco": "Praça de Castelo Branco",
+   "lat": -20.37327,
+   "lon": -40.372652,
+   "precisao": "exata",
+   "tipo": "rima",
+   "instagram": [
+    "batalhadocastelo_"
+   ]
+  },
+  "flexal-2": {
+   "nome": "Flexal II",
+   "cidade": "Cariacica",
+   "bairro": "Flexal II",
+   "endereco": "Flexal II",
+   "lat": -20.283762,
+   "lon": -40.385031,
+   "precisao": "bairro",
+   "tipo": "rima",
+   "instagram": [
+    "batalhadof"
+   ]
+  },
+  "praca-colina": {
+   "nome": "Praça Colina de Laranjeiras",
+   "cidade": "Serra",
+   "bairro": "Colina de Laranjeiras",
+   "endereco": "Praça Colina de Laranjeiras",
+   "lat": -20.187681,
+   "lon": -40.257949,
+   "precisao": "exata",
+   "tipo": "rima",
+   "instagram": [
+    "batalhadacolina"
+   ]
+  },
+  "praca-da-paz-carloni": {
+   "nome": "Praça da Paz",
+   "cidade": "Serra",
+   "bairro": "André Carloni",
+   "endereco": "Praça da Paz",
+   "lat": -20.229548,
+   "lon": -40.279857,
+   "precisao": "exata",
+   "tipo": "rima",
+   "instagram": [
+    "batalhadaregiao"
+   ]
+  },
+  "praca-encontro-das-aguas": {
+   "nome": "Praça Encontro das Águas",
+   "cidade": "Serra",
+   "bairro": "Jacaraípe",
+   "endereco": "Praça Encontro das Águas",
+   "lat": -20.155477,
+   "lon": -40.185192,
+   "precisao": "exata",
+   "tipo": "rima",
+   "instagram": [
+    "batalhadaorla.es"
+   ],
+   "foto": {
+    "arquivo": "praca-encontro-das-aguas",
+    "legenda": "barcos no Ribeirão Juara",
+    "arredores": true,
+    "autor": "TMbux, 2014",
+    "licenca": "CC BY-SA 3.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ribeir%C3%A3o_Juara_-_panoramio_(11).jpg"
+   }
+  },
+  "praca-dos-ipes": {
+   "nome": "Praça dos Ipês",
+   "cidade": "Serra",
+   "bairro": "Barcelona",
+   "endereco": "Praça dos Ipês",
+   "lat": -20.172224,
+   "lon": -40.253453,
+   "precisao": "bairro",
+   "tipo": "rima",
+   "instagram": [
+    "elemento9convida"
+   ]
+  },
+  "praca-nova-bethania": {
+   "nome": "Praça de Nova Bethânia",
+   "cidade": "Viana",
+   "bairro": "Nova Bethânia",
+   "endereco": "Praça de Nova Bethânia",
+   "lat": -20.373397,
+   "lon": -40.415883,
+   "precisao": "bairro",
+   "tipo": "rima",
+   "instagram": [
+    "batalhadonboficial"
+   ]
+  },
+  "rua-elisa-maria": {
+   "nome": "Rua Elisa Maria, 791",
+   "cidade": "São Mateus",
+   "bairro": "Guriri",
+   "endereco": "R. Elisa Maria (Rua 13), 791",
+   "lat": -18.732877,
+   "lon": -39.755713,
+   "precisao": "rua",
+   "tipo": "rima",
+   "instagram": [
+    "batalhadosemaforo"
+   ]
+  },
+  "pista-colatina-velha": {
+   "nome": "Pista de Skate de Colatina Velha",
+   "cidade": "Colatina",
+   "bairro": "Colatina Velha",
+   "endereco": "Pista de skate",
+   "lat": -19.527157,
+   "lon": -40.61862,
+   "precisao": "bairro",
+   "tipo": "rima",
+   "instagram": [
+    "batalhadaclaro_"
+   ]
+  },
+  "praca-22-de-agosto": {
+   "nome": "Praça 22 de Agosto",
+   "cidade": "Linhares",
+   "bairro": "Centro",
+   "endereco": "Praça 22 de Agosto",
+   "lat": -19.405278,
+   "lon": -40.068672,
+   "precisao": "exata",
+   "tipo": "rima",
+   "instagram": [
+    "linhademcs"
+   ],
+   "foto": {
+    "arquivo": "praca-22-de-agosto",
+    "legenda": "o Casarão dos Calmon, em Linhares",
+    "arredores": true,
+    "autor": "Rafael Deminicis, 2023",
+    "licenca": "CC BY-SA 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Casar%C3%A3o_dos_Calmons_Linhares-ES_1.jpg"
+   }
+  },
+  "galpao-agua-quente": {
+   "nome": "Galpão Cultural Água Quente",
+   "cidade": "Guarapari",
+   "bairro": "Guarapari",
+   "endereco": "Guarapari",
+   "lat": -20.6717,
+   "lon": -40.4989,
+   "precisao": "cidade",
+   "tipo": "rima",
+   "instagram": [
+    "bdgoficial_"
+   ]
+  },
+  "masterplace": {
+   "nome": "Masterplace Mall",
+   "cidade": "Vitória",
+   "bairro": "Barro Vermelho",
+   "endereco": "Av. Nossa Senhora da Penha, 2150",
+   "lat": -20.293828,
+   "lon": -40.300805,
+   "precisao": "exata",
+   "tipo": "feira",
+   "instagram": [
+    "masterplacemall",
+    "feiracapixabadovinil"
+   ]
+  },
+  "conjunto-dos-estados": {
+   "nome": "Cerimonial Conjunto dos Estados",
+   "cidade": "Vitória",
+   "bairro": "Jardim da Penha",
+   "endereco": "R. Francisco Eugênio Mussiello, 1080",
+   "lat": -20.283593,
+   "lon": -40.295215,
+   "precisao": "rua",
+   "tipo": "feira",
+   "instagram": [
+    "brechojardimdapenha"
+   ],
+   "foto": {
+    "arquivo": "conjunto-dos-estados",
+    "legenda": "a feira livre de Jardim da Penha",
+    "arredores": true,
+    "autor": "Vilamir Azevedo, 2013",
+    "licenca": "CC BY-SA 3.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Feira_de_Jardim_da_Penha_-_Vit%C3%B3ria-ES_-_panoramio.jpg"
+   }
+  },
+  "praca-getulio-vargas": {
+   "nome": "Praça Getúlio Vargas",
+   "cidade": "Vitória",
+   "bairro": "Centro",
+   "endereco": "Praça Getúlio Vargas",
+   "lat": -20.32055,
+   "lon": -40.330926,
+   "precisao": "exata",
+   "tipo": "feira",
+   "foto": {
+    "arquivo": "praca-getulio-vargas",
+    "legenda": "A estátua de Getúlio Vargas, na praça",
+    "autor": "Paul R. Burley",
+    "licenca": "CC BY-SA 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Est%C3%A1tua_de_Get%C3%BAlio_Vargas_Vit%C3%B3ria_Esp%C3%ADrito_Santo_2019-5346.jpg"
+   }
+  },
+  "rua-da-lama": {
+   "nome": "Rua da Lama",
+   "cidade": "Vitória",
+   "bairro": "Jardim da Penha",
+   "endereco": "Av. Anísio Fernandes Coelho",
+   "lat": -20.285478,
+   "lon": -40.295793,
+   "precisao": "rua",
+   "tipo": "feira",
+   "foto": {
+    "arquivo": "rua-da-lama",
+    "legenda": "noite de feira em Jardim da Penha, em 2010",
+    "arredores": true,
+    "autor": "Vinicius, 2010",
+    "licenca": "CC BY-SA 2.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:%C3%89_dia_de_feira_(5219586691).jpg"
+   }
+  },
+  "praca-dos-namorados": {
+   "nome": "Praça dos Namorados",
+   "cidade": "Vitória",
+   "bairro": "Praia do Canto",
+   "endereco": "Av. Saturnino de Brito",
+   "lat": -20.29978,
+   "lon": -40.291404,
+   "precisao": "exata",
+   "tipo": "feira",
+   "foto": {
+    "arquivo": "praca-dos-namorados",
+    "legenda": "A praça, na orla da Praia do Canto",
+    "autor": "Vilamir Azevedo, 2013",
+    "licenca": "CC BY-SA 3.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Pra%C3%A7a_dos_Namorados_-_Vit%C3%B3ria-ES_-_panoramio_(3).jpg"
+   }
+  },
+  "shopping-mestre-alvaro": {
+   "nome": "Shopping Mestre Álvaro",
+   "cidade": "Serra",
+   "bairro": "Eurico Salles",
+   "endereco": "Av. João Palácio, 300",
+   "lat": -20.240136,
+   "lon": -40.274852,
+   "precisao": "exata",
+   "tipo": "feira",
+   "instagram": [
+    "shoppingmestrealvaro",
+    "dungeoncapixaba"
+   ]
+  },
+  "oldskull": {
+   "nome": "Oldskull Bar",
+   "cidade": "Vila Velha",
+   "bairro": "Planalto",
+   "endereco": "Av. Carlos Lindenberg, 5126",
+   "lat": -20.354957,
+   "lon": -40.335315,
+   "precisao": "rua",
+   "tipo": "musica",
+   "instagram": [
+    "oldskull_bar"
+   ],
+   "nota": "Bar de metal, terror e quadrinhos. Abre quarta e quinta das 18h à meia-noite, sexta e sábado das 18h às 3h."
+  },
+  "mucane": {
+   "nome": "Museu Capixaba do Negro (Mucane)",
+   "cidade": "Vitória",
+   "bairro": "Centro",
+   "endereco": "Av. República, 121",
+   "lat": -20.32094,
+   "lon": -40.341469,
+   "precisao": "exata",
+   "tipo": "exposicao",
+   "foto": {
+    "arquivo": "mucane",
+    "legenda": "O museu, ao lado do Parque Moscoso",
+    "autor": "Rafael Deminicis, 2024",
+    "licenca": "CC BY 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by/4.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Museu_Capixaba_do_Negro_MUCANE_Vit%C3%B3ria_ES6.jpg"
+   }
+  },
+  "palacio-anchieta": {
+   "nome": "Palácio Anchieta",
+   "cidade": "Vitória",
+   "bairro": "Centro",
+   "endereco": "Praça João Clímaco",
+   "lat": -20.321276,
+   "lon": -40.339798,
+   "precisao": "exata",
+   "tipo": "exposicao",
+   "foto": {
+    "arquivo": "palacio-anchieta",
+    "legenda": "A escadaria e a fachada do palácio",
+    "autor": "Paul R. Burley, 2019",
+    "licenca": "CC BY-SA 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_Anchieta_Vit%C3%B3ria_Esp%C3%ADrito_Santo_2019-4649.jpg"
+   }
+  },
+  "mercado-da-capixaba": {
+   "nome": "Mercado da Capixaba",
+   "cidade": "Vitória",
+   "bairro": "Centro",
+   "endereco": "Av. Jerônimo Monteiro, 748",
+   "lat": -20.319713,
+   "lon": -40.332402,
+   "precisao": "exata",
+   "tipo": "samba",
+   "instagram": [
+    "panelaezildaconvidam"
+   ],
+   "foto": {
+    "arquivo": "mercado-da-capixaba",
+    "legenda": "O mercado, em 2019",
+    "autor": "Paul R. Burley, 2019",
+    "licenca": "CC BY-SA 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Mercado_da_Capixaba_Vit%C3%B3ria_Esp%C3%ADrito_Santo_2019-5147.jpg"
+   }
+  },
+  "cine-metropolis": {
+   "nome": "Cine Metrópolis",
+   "cidade": "Vitória",
+   "bairro": "Goiabeiras",
+   "endereco": "Av. Fernando Ferrari, 514, campus da Ufes",
+   "lat": -20.277806,
+   "lon": -40.302345,
+   "precisao": "exata",
+   "tipo": "cinema",
+   "instagram": [
+    "cineclubemetropolis"
+   ],
+   "foto": {
+    "arquivo": "cine-metropolis",
+    "legenda": "o campus da Ufes em Goiabeiras, em 2011",
+    "arredores": true,
+    "autor": "Gabriel de Andrade Fernandes, 2011",
+    "licenca": "CC BY-SA 2.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ufes_(6571844141).jpg"
+   }
+  },
+  "praia-de-camburi": {
+   "nome": "Praia de Camburi",
+   "cidade": "Vitória",
+   "bairro": "Orla de Camburi",
+   "endereco": "Av. Dante Michelini",
+   "lat": -20.2745,
+   "lon": -40.283,
+   "precisao": "rua",
+   "tipo": "musica",
+   "foto": {
+    "arquivo": "praia-de-camburi",
+    "legenda": "O calçadão no fim da tarde",
+    "autor": "Tedd Santana, 2018",
+    "licenca": "CC BY-SA 2.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cenas_de_Camburi_(47013903204).jpg"
+   }
+  },
+  "ilha-das-caieiras": {
+   "nome": "Ilha das Caieiras",
+   "cidade": "Vitória",
+   "bairro": "Ilha das Caieiras",
+   "endereco": "Ilha das Caieiras",
+   "lat": -20.276708,
+   "lon": -40.336755,
+   "precisao": "bairro",
+   "tipo": "festa",
+   "foto": {
+    "arquivo": "ilha-das-caieiras",
+    "legenda": "As casas sobre a água",
+    "autor": "jsilvares, 2013",
+    "licenca": "CC BY 3.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by/3.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ilha_das_caieiras_-_panoramio_(2).jpg"
+   }
+  },
+  "orla-de-cariacica": {
+   "nome": "Nova Orla de Cariacica",
+   "cidade": "Cariacica",
+   "bairro": "Porto de Santana",
+   "endereco": "Porto de Santana",
+   "lat": -20.310187,
+   "lon": -40.36734,
+   "precisao": "bairro",
+   "tipo": "musica",
+   "foto": {
+    "arquivo": "orla-de-cariacica",
+    "legenda": "barcos em Porto de Santana, em 2013",
+    "arredores": true,
+    "autor": "jsilvares, 2013",
+    "licenca": "CC BY 3.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by/3.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Porto_santana,_cariacica_es_-_panoramio.jpg"
+   }
+  },
+  "matriz-da-serra": {
+   "nome": "Igreja Matriz da Serra",
+   "cidade": "Serra",
+   "bairro": "Serra Sede",
+   "endereco": "Praça Barbosa Leão",
+   "lat": -20.129151,
+   "lon": -40.30772,
+   "precisao": "exata",
+   "tipo": "tradicao",
+   "instagram": [
+    "abcserra"
+   ],
+   "foto": {
+    "arquivo": "matriz-da-serra",
+    "legenda": "A igreja, na Serra Sede",
+    "autor": "Ricardo Freitas, 2013",
+    "licenca": "CC BY-SA 3.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Igreja_Nossa_Senhora_da_Concei%C3%A7%C3%A3o_-_Serra_Sede_-_ES_-_panoramio_(3).jpg"
+   }
+  },
+  "santuario-de-anchieta": {
+   "nome": "Santuário de São José de Anchieta",
+   "cidade": "Anchieta",
+   "bairro": "Centro",
+   "endereco": "Praça da Matriz",
+   "lat": -20.804274,
+   "lon": -40.653632,
+   "precisao": "exata",
+   "tipo": "exposicao",
+   "instagram": [
+    "santuariodeanchieta"
+   ],
+   "foto": {
+    "arquivo": "santuario-de-anchieta",
+    "legenda": "A igreja do santuário",
+    "autor": "Marcelo Moryan/MTur, 2018",
+    "licenca": "domínio público",
+    "pagina": "https://commons.wikimedia.org/wiki/File:MarceloMoryan_SantuarioNacionalJosedeAnchieta_Anchieta_ES_(40182568104).jpg"
+   }
+  },
+  "praia-central-anchieta": {
+   "nome": "Praia Central de Anchieta",
+   "cidade": "Anchieta",
+   "bairro": "Centro",
+   "endereco": "Praia Central",
+   "lat": -20.8072,
+   "lon": -40.6482,
+   "precisao": "bairro",
+   "tipo": "musica",
+   "instagram": [
+    "anchietaturismo"
+   ],
+   "foto": {
+    "arquivo": "praia-central-anchieta",
+    "legenda": "Um barco na praia do Centro",
+    "autor": "Marcelo Moryan/MTur, 2018",
+    "licenca": "domínio público",
+    "pagina": "https://commons.wikimedia.org/wiki/File:MarceloMoryan_PraiadoCentro_Anchieta_ES_(39996768145).jpg"
+   }
+  },
+  "vila-de-natal-anchieta": {
+   "nome": "Pavilhão do Empreendedor",
+   "cidade": "Anchieta",
+   "bairro": "Centro",
+   "endereco": "Estacionamento do Pavilhão do Empreendedor",
+   "lat": -20.805933,
+   "lon": -40.651448,
+   "precisao": "bairro",
+   "tipo": "teatro",
+   "instagram": [
+    "anchietaturismo"
+   ],
+   "foto": {
+    "arquivo": "vila-de-natal-anchieta",
+    "legenda": "a avenida da Praia Central",
+    "arredores": true,
+    "autor": "HVL, 2025",
+    "licenca": "CC BY 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by/4.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Avenida_Carlos_Lindenberg_com_a_Praia_Central_%C3%A0_direita,_Anchieta_ES.JPG"
+   }
+  },
+  "praca-calil-miguel": {
+   "nome": "Praça Calil Miguel",
+   "cidade": "Anchieta",
+   "bairro": "Iriri",
+   "endereco": "Praça Calil Miguel",
+   "lat": -20.8328,
+   "lon": -40.6972,
+   "precisao": "bairro",
+   "tipo": "tradicao",
+   "instagram": [
+    "iririvivo"
+   ],
+   "foto": {
+    "arquivo": "praca-calil-miguel",
+    "legenda": "a Praia dos Namorados, em Iriri",
+    "arredores": true,
+    "autor": "Fernando Madeira/MTur, 2018",
+    "licenca": "domínio público",
+    "pagina": "https://commons.wikimedia.org/wiki/File:FernandoMadeira_BalneariodeIriri-PraiadosNamorados_Anchieta_ES_(26018358297).jpg"
+   }
+  },
+  "boca-da-baleia": {
+   "nome": "Boca da Baleia",
+   "cidade": "Anchieta",
+   "bairro": "Castelhanos",
+   "endereco": "Boca da Baleia",
+   "lat": -20.838704,
+   "lon": -40.630503,
+   "precisao": "exata",
+   "tipo": "festa",
+   "instagram": [
+    "anchietaturismo"
+   ],
+   "foto": {
+    "arquivo": "boca-da-baleia",
+    "legenda": "Fim de tarde na Boca da Baleia",
+    "autor": "Cristiano Brites, 2014",
+    "licenca": "CC BY-SA 3.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Boca_da_baleia.jpeg"
+   }
+  },
+  "castelhanos": {
+   "nome": "Praia dos Castelhanos",
+   "cidade": "Anchieta",
+   "bairro": "Castelhanos",
+   "endereco": "Praia dos Castelhanos",
+   "lat": -20.836251,
+   "lon": -40.626326,
+   "precisao": "exata",
+   "tipo": "samba",
+   "instagram": [
+    "anchietaturismo"
+   ],
+   "foto": {
+    "arquivo": "castelhanos",
+    "legenda": "Amanhecer em Castelhanos",
+    "autor": "Netty Assuncao, 2014",
+    "licenca": "CC BY 3.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by/3.0/deed.pt-br",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Amanhecer_(64423659).jpeg"
+   }
+  }
+ },
+ "eventos": [
+  {
+   "id": "feira-capixaba-do-vinil-mpb-1214-1200",
+   "titulo": "Feira Capixaba do Vinil: MPB",
+   "tipo": "feira",
+   "lugar": "masterplace",
+   "inicio": "2026-12-14T12:00",
+   "fim": "2026-12-14T18:00",
+   "detalhe": "Edição de Natal",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Instagram @feiracapixabadovinil",
+    "url": "https://www.instagram.com/feiracapixabadovinil/p/Dg5C9QWRbPM/"
+   }
+  },
+  {
+   "id": "yellow-cake-1214-1700",
+   "titulo": "Yellow Cake",
+   "tipo": "cinema",
+   "lugar": "cine-metropolis",
+   "inicio": "2026-12-14T17:00",
+   "fim": "2026-12-14T18:40",
+   "detalhe": "97 minutos",
+   "preco": {
+    "gratis": false,
+    "texto": "R$ 8 a R$ 16"
+   },
+   "fonte": {
+    "nome": "Cine Metrópolis",
+    "url": "https://cinema.ufes.br/programa-semana"
+   }
+  },
+  {
+   "id": "batalha-do-estacionamento-11-anos-1214-1800",
+   "titulo": "Batalha do Estacionamento: 11 anos",
+   "tipo": "rima",
+   "lugar": "horto-de-maruipe",
+   "inicio": "2026-12-14T18:00",
+   "fim": "2026-12-14T22:00",
+   "detalhe": "Edição de aniversário",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Instagram @batalhadoestacionamento",
+    "url": "https://www.instagram.com/batalhadoestacionamento/p/Dg7rEmIhjOq/"
+   },
+   "aviso": "O post de hoje marca 18h; um anterior dizia 19h."
+  },
+  {
+   "id": "serenata-natalina-com-serenata-de-favela-1214-1830",
+   "titulo": "Serenata Natalina com Serenata de Favela",
+   "tipo": "musica",
+   "lugar": "sesc-vila-velha",
+   "inicio": "2026-12-14T18:30",
+   "fim": null,
+   "detalhe": "Palco Sesc",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis, com retirada de ingresso"
+   },
+   "fonte": {
+    "nome": "Sesc ES",
+    "url": "https://sesc-es.com.br/evento/serenata-natalina-com-serenata-de-favela/"
+   }
+  },
+  {
+   "id": "jogos-vorazes-amanhecer-na-colheita-1214-1900",
+   "titulo": "Jogos Vorazes: Amanhecer na Colheita",
+   "tipo": "cinema",
+   "lugar": "cine-metropolis",
+   "inicio": "2026-12-14T19:00",
+   "fim": "2026-12-14T21:40",
+   "detalhe": "159 minutos",
+   "preco": {
+    "gratis": false,
+    "texto": "R$ 8 a R$ 16"
+   },
+   "fonte": {
+    "nome": "Cine Metrópolis",
+    "url": "https://cinema.ufes.br/programa-semana"
+   }
+  },
+  {
+   "id": "segundas-intencoes-hebert-e-sandro-1214-2030",
+   "titulo": "Segundas Intenções: Hebert e Sandro",
+   "tipo": "teatro",
+   "lugar": "joker",
+   "inicio": "2026-12-14T20:30",
+   "fim": "2026-12-14T23:30",
+   "detalhe": "Stand-up, última edição do ano",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/segundas-intencoes-hebert-e-sandro/3677413"
+   }
+  },
+  {
+   "id": "feira-capixaba-do-vinil-rock-1215-1200",
+   "titulo": "Feira Capixaba do Vinil: Rock",
+   "tipo": "feira",
+   "lugar": "masterplace",
+   "inicio": "2026-12-15T12:00",
+   "fim": "2026-12-15T18:00",
+   "detalhe": "Edição de Natal",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Instagram @feiracapixabadovinil",
+    "url": "https://www.instagram.com/feiracapixabadovinil/p/Dg5C9QWRbPM/"
+   }
+  },
+  {
+   "id": "yellow-cake-1215-1700",
+   "titulo": "Yellow Cake",
+   "tipo": "cinema",
+   "lugar": "cine-metropolis",
+   "inicio": "2026-12-15T17:00",
+   "fim": "2026-12-15T18:40",
+   "detalhe": "97 minutos",
+   "preco": {
+    "gratis": false,
+    "texto": "R$ 8 a R$ 16"
+   },
+   "fonte": {
+    "nome": "Cine Metrópolis",
+    "url": "https://cinema.ufes.br/programa-semana"
+   }
+  },
+  {
+   "id": "juliane-gamboa-jazzwoman-1215-2000",
+   "titulo": "Juliane Gamboa: Jazzwoman",
+   "tipo": "musica",
+   "lugar": "sesc-gloria",
+   "inicio": "2026-12-15T20:00",
+   "fim": "2026-12-15T21:00",
+   "detalhe": "Teatro Glória",
+   "preco": {
+    "gratis": false,
+    "texto": "R$ 30 a R$ 60"
+   },
+   "fonte": {
+    "nome": "Lets.events (Sesc)",
+    "url": "https://lets.events/e/sesc-grandes-espetaculos-juliane-gamboa-jazzwoman/"
+   }
+  },
+  {
+   "id": "feira-capixaba-do-vinil-vinil-solidario-1216-1200",
+   "titulo": "Feira Capixaba do Vinil: Vinil Solidário",
+   "tipo": "feira",
+   "lugar": "masterplace",
+   "inicio": "2026-12-16T12:00",
+   "fim": "2026-12-16T18:00",
+   "detalhe": "Edição de Natal",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Instagram @feiracapixabadovinil",
+    "url": "https://www.instagram.com/feiracapixabadovinil/p/Dg5C9QWRbPM/"
+   }
+  },
+  {
+   "id": "o-senhor-das-moscas-1216-1300",
+   "titulo": "O Senhor das Moscas",
+   "tipo": "cinema",
+   "lugar": "cine-metropolis",
+   "inicio": "2026-12-16T13:00",
+   "fim": "2026-12-16T15:30",
+   "detalhe": "Sessão seguida de debate",
+   "preco": {
+    "gratis": false,
+    "texto": "R$ 8 a R$ 16"
+   },
+   "fonte": {
+    "nome": "Cine Metrópolis",
+    "url": "https://cinema.ufes.br/programa-semana"
+   }
+  },
+  {
+   "id": "panorama-espirito-santo-programa-a-1216-1500",
+   "titulo": "Panorama Espírito Santo, programa A",
+   "tipo": "cinema",
+   "lugar": "sesc-gloria",
+   "inicio": "2026-12-16T15:00",
+   "fim": "2026-12-16T16:00",
+   "detalhe": "9ª Mostra Sesc de Cinema · Sala Marien Calixte, 3º andar",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Lets.events (Sesc)",
+    "url": "https://lets.events/e/panorama-espirito-santo-programa-a-9-mostra-sesc-de-cinema-cine-sesc-gloria-3/"
+   }
+  },
+  {
+   "id": "jogos-vorazes-amanhecer-na-colheita-1216-1600",
+   "titulo": "Jogos Vorazes: Amanhecer na Colheita",
+   "tipo": "cinema",
+   "lugar": "cine-metropolis",
+   "inicio": "2026-12-16T16:00",
+   "fim": "2026-12-16T18:40",
+   "detalhe": "159 minutos",
+   "preco": {
+    "gratis": false,
+    "texto": "R$ 8 a R$ 16"
+   },
+   "fonte": {
+    "nome": "Cine Metrópolis",
+    "url": "https://cinema.ufes.br/programa-semana"
+   }
+  },
+  {
+   "id": "panorama-espirito-santo-programa-d-1216-1830",
+   "titulo": "Panorama Espírito Santo, programa D",
+   "tipo": "cinema",
+   "lugar": "sesc-gloria",
+   "inicio": "2026-12-16T18:30",
+   "fim": "2026-12-16T19:30",
+   "detalhe": "9ª Mostra Sesc de Cinema · Sala Marien Calixte, 3º andar",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Lets.events (Sesc)",
+    "url": "https://lets.events/e/panorama-espirito-santo-programa-d-9-mostra-sesc-de-cinema-cine-sesc-gloria/"
+   }
+  },
+  {
+   "id": "3-obas-de-xango-1216-1900",
+   "titulo": "3 Obás de Xangô",
+   "tipo": "cinema",
+   "lugar": "sesc-gloria",
+   "inicio": "2026-12-16T19:00",
+   "fim": "2026-12-16T20:20",
+   "detalhe": "Sala Cariê Lindenberg, 2º andar",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Lets.events (Sesc)",
+    "url": "https://lets.events/e/3-obas-de-xango-cine-sesc-gloria-programacao-regular-2/"
+   }
+  },
+  {
+   "id": "palestra-com-aline-bei-1216-1900",
+   "titulo": "Palestra com Aline Bei",
+   "tipo": "letras",
+   "lugar": "sesc-gloria",
+   "inicio": "2026-12-16T19:00",
+   "fim": "2026-12-16T21:00",
+   "detalhe": "Circuito Sesc de Literatura · Teatro Glória",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Lets.events (Sesc)",
+    "url": "https://lets.events/e/circuito-sesc-de-literatura-palestra-com-aline-bei-9b/"
+   }
+  },
+  {
+   "id": "laboratorio-vestir-do-futuro-1216-1900",
+   "titulo": "Laboratório Vestir do Futuro",
+   "tipo": "letras",
+   "lugar": "sesc-gloria",
+   "inicio": "2026-12-16T19:00",
+   "fim": "2026-12-16T22:00",
+   "detalhe": "Oficina até 19/12 · Sala da Palavra",
+   "preco": {
+    "gratis": null,
+    "texto": "Preço não informado"
+   },
+   "fonte": {
+    "nome": "Lets.events (Sesc)",
+    "url": "https://lets.events/e/arte-educacao-laboratorio-vestir-do-futuro/"
+   }
+  },
+  {
+   "id": "caleidoscopio-um-espetaculo-feito-de-caq-1216-1930",
+   "titulo": "Caleidoscópio: um espetáculo feito de caquinhos",
+   "tipo": "teatro",
+   "lugar": "theatro-carlos-gomes",
+   "inicio": "2026-12-16T19:30",
+   "fim": "2026-12-16T21:00",
+   "detalhe": "Dança, turma da FAFI",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis, com retirada de ingresso"
+   },
+   "fonte": {
+    "nome": "Secult ES",
+    "url": "https://secult.es.gov.br/theatro-carlos-gomes-confira-a-programacao-semanal-de-16-a-20-de-dezembro"
+   }
+  },
+  {
+   "id": "ninguem-vai-me-dizer-o-meu-lugar-1216-2000",
+   "titulo": "Ninguém Vai Me Dizer o Meu Lugar",
+   "tipo": "musica",
+   "lugar": "sesc-gloria",
+   "inicio": "2026-12-16T20:00",
+   "fim": "2026-12-16T21:00",
+   "detalhe": "Cena Musical · Teatro Virgínia Tamanini",
+   "preco": {
+    "gratis": false,
+    "texto": "R$ 15 a R$ 30"
+   },
+   "fonte": {
+    "nome": "Lets.events (Sesc)",
+    "url": "https://lets.events/e/cena-musical-show-ninguem-vai-me-dizer-o-meu-lugar/"
+   }
+  },
+  {
+   "id": "feira-capixaba-do-vinil-dia-do-compacto-1217-1200",
+   "titulo": "Feira Capixaba do Vinil: Dia do Compacto",
+   "tipo": "feira",
+   "lugar": "masterplace",
+   "inicio": "2026-12-17T12:00",
+   "fim": "2026-12-17T18:00",
+   "detalhe": "Edição de Natal",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Instagram @feiracapixabadovinil",
+    "url": "https://www.instagram.com/feiracapixabadovinil/p/Dg5C9QWRbPM/"
+   }
+  },
+  {
+   "id": "panorama-espirito-santo-programa-b-1217-1500",
+   "titulo": "Panorama Espírito Santo, programa B",
+   "tipo": "cinema",
+   "lugar": "sesc-gloria",
+   "inicio": "2026-12-17T15:00",
+   "fim": "2026-12-17T16:00",
+   "detalhe": "9ª Mostra Sesc de Cinema · Sala Marien Calixte, 3º andar",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Lets.events (Sesc)",
+    "url": "https://lets.events/e/panorama-espirito-santo-programa-b-9-mostra-sesc-de-cinema-cine-sesc-gloria-3/"
+   }
+  },
+  {
+   "id": "selvagens-1217-1830",
+   "titulo": "Selvagens",
+   "tipo": "cinema",
+   "lugar": "sesc-gloria",
+   "inicio": "2026-12-17T18:30",
+   "fim": "2026-12-17T20:00",
+   "detalhe": "Repescagem Cine Sesc · Sala Marien Calixte, 3º andar",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Lets.events (Sesc)",
+    "url": "https://lets.events/e/selvagens-repescagem-2026-cine-sesc-gloria-2/"
+   }
+  },
+  {
+   "id": "mulheres-na-ciencia-1217-1900",
+   "titulo": "Mulheres na Ciência",
+   "tipo": "cinema",
+   "lugar": "sesc-gloria",
+   "inicio": "2026-12-17T19:00",
+   "fim": "2026-12-17T19:50",
+   "detalhe": "Festival de Filmes de Ciência · Sala Cariê Lindenberg, 2º andar",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Lets.events (Sesc)",
+    "url": "https://lets.events/e/sessao-mulheres-na-ciencia-festival-de-filmes-de-ciencia-2026-cine-sesc-gloria-4/"
+   }
+  },
+  {
+   "id": "o-admiravel-amanha-1217-1930",
+   "titulo": "O Admirável Amanhã",
+   "tipo": "teatro",
+   "lugar": "sesc-gloria",
+   "inicio": "2026-12-17T19:30",
+   "fim": "2026-12-17T20:30",
+   "detalhe": "Cena Local · Teatro Virgínia Tamanini",
+   "preco": {
+    "gratis": false,
+    "texto": "R$ 13 a R$ 20"
+   },
+   "fonte": {
+    "nome": "Lets.events (Sesc)",
+    "url": "https://lets.events/e/cena-local-o-admiravel-amanha/"
+   }
+  },
+  {
+   "id": "concerto-de-natal-orquestra-sonatha-1217-2000",
+   "titulo": "Concerto de Natal: Orquestra Sonatha",
+   "tipo": "musica",
+   "lugar": "sesc-aracruz",
+   "inicio": "2026-12-17T20:00",
+   "fim": null,
+   "detalhe": "Palco Sesc",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis, com retirada de ingresso"
+   },
+   "fonte": {
+    "nome": "Sesc ES",
+    "url": "https://sesc-es.com.br/evento/concerto-de-natal-orquestra-sonatha/"
+   }
+  },
+  {
+   "id": "ultimo-ensaio-1217-2000",
+   "titulo": "Último Ensaio",
+   "tipo": "teatro",
+   "lugar": "theatro-carlos-gomes",
+   "inicio": "2026-12-17T20:00",
+   "fim": "2026-12-17T21:40",
+   "detalhe": "Turma Fernanda Torres, FAFI",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis, com retirada de ingresso"
+   },
+   "fonte": {
+    "nome": "Secult ES",
+    "url": "https://secult.es.gov.br/theatro-carlos-gomes-confira-a-programacao-semanal-de-16-a-20-de-dezembro"
+   }
+  },
+  {
+   "id": "aquele-cara-sou-eu-1217-2000",
+   "titulo": "Aquele Cara Sou Eu!",
+   "tipo": "teatro",
+   "lugar": "joker",
+   "inicio": "2026-12-17T20:00",
+   "fim": "2026-12-17T22:00",
+   "detalhe": "Stand-up",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 18,99"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/aquele-cara-sou-eu/3662747"
+   }
+  },
+  {
+   "id": "garimpei-encontro-de-brechos-1218-0900",
+   "titulo": "Garimpei! Encontro de Brechós",
+   "tipo": "feira",
+   "lugar": "conjunto-dos-estados",
+   "inicio": "2026-12-18T09:00",
+   "fim": "2026-12-18T20:00",
+   "detalhe": "Especial de Natal",
+   "preco": {
+    "gratis": null,
+    "texto": "Preço não informado"
+   },
+   "fonte": {
+    "nome": "Instagram @brechojardimdapenha",
+    "url": "https://www.instagram.com/brechojardimdapenha/p/Dg0ZKnosVnI/"
+   }
+  },
+  {
+   "id": "feira-capixaba-do-vinil-raridades-1218-1200",
+   "titulo": "Feira Capixaba do Vinil: Raridades",
+   "tipo": "feira",
+   "lugar": "masterplace",
+   "inicio": "2026-12-18T12:00",
+   "fim": "2026-12-18T18:00",
+   "detalhe": "Edição de Natal",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Instagram @feiracapixabadovinil",
+    "url": "https://www.instagram.com/feiracapixabadovinil/p/Dg5C9QWRbPM/"
+   }
+  },
+  {
+   "id": "panorama-espirito-santo-programa-c-1218-1500",
+   "titulo": "Panorama Espírito Santo, programa C",
+   "tipo": "cinema",
+   "lugar": "sesc-gloria",
+   "inicio": "2026-12-18T15:00",
+   "fim": "2026-12-18T16:10",
+   "detalhe": "9ª Mostra Sesc de Cinema · Sala Marien Calixte, 3º andar",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Lets.events (Sesc)",
+    "url": "https://lets.events/e/panorama-espirito-santo-programa-c-9-mostra-sesc-de-cinema-cine-sesc-gloria-3/"
+   }
+  },
+  {
+   "id": "a-moqueca-e-aqui-nana-nunes-e-maca-eletr-1218-1800",
+   "titulo": "A Moqueca é Aqui!: Nana Nunes e Maçã Elétrica",
+   "tipo": "tradicao",
+   "lugar": "praca-calil-miguel",
+   "inicio": "2026-12-18T18:00",
+   "fim": "2026-12-19T01:00",
+   "detalhe": "19h30 aula-show de moqueca e Banda Maçã Elétrica, 22h30 Nana Nunes",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Instagram @iririvivo",
+    "url": "https://www.instagram.com/iririvivo/p/DgiWddpMpEY/"
+   }
+  },
+  {
+   "id": "anos-dourados-1218-1830",
+   "titulo": "Anos Dourados",
+   "tipo": "cinema",
+   "lugar": "sesc-gloria",
+   "inicio": "2026-12-18T18:30",
+   "fim": "2026-12-18T20:10",
+   "detalhe": "Repescagem Cine Sesc · Sala Marien Calixte, 3º andar",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Lets.events (Sesc)",
+    "url": "https://lets.events/e/anos-dourados-repescagem-2026-cine-sesc-gloria-2/"
+   }
+  },
+  {
+   "id": "retratos-fantasmas-1218-1900",
+   "titulo": "Retratos Fantasmas",
+   "tipo": "cinema",
+   "lugar": "sesc-gloria",
+   "inicio": "2026-12-18T19:00",
+   "fim": "2026-12-18T20:35",
+   "detalhe": "Repescagem Cine Sesc · Sala Cariê Lindenberg, 2º andar",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Lets.events (Sesc)",
+    "url": "https://lets.events/e/retratos-fantasmas-repescagem-2026-cine-sesc-gloria-3/"
+   }
+  },
+  {
+   "id": "cantata-de-natal-1218-1900",
+   "titulo": "Cantata de Natal",
+   "tipo": "musica",
+   "lugar": "praca-costa-pereira",
+   "inicio": "2026-12-18T19:00",
+   "fim": null,
+   "detalhe": "Coralivre Jaceguay Lins, Coral da Ufes e coral infantojuvenil",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Mapa Cultural ES",
+    "url": "https://mapa.cultura.es.gov.br/evento/2265/"
+   }
+  },
+  {
+   "id": "o-admiravel-amanha-1218-1930",
+   "titulo": "O Admirável Amanhã",
+   "tipo": "teatro",
+   "lugar": "sesc-gloria",
+   "inicio": "2026-12-18T19:30",
+   "fim": "2026-12-18T20:30",
+   "detalhe": "Cena Local · Teatro Virgínia Tamanini",
+   "preco": {
+    "gratis": false,
+    "texto": "R$ 13 a R$ 20"
+   },
+   "fonte": {
+    "nome": "Lets.events (Sesc)",
+    "url": "https://lets.events/e/cena-local-o-admiravel-amanha-3/"
+   }
+  },
+  {
+   "id": "a-folia-do-deus-menino-1218-1930",
+   "titulo": "A Folia do Deus Menino",
+   "tipo": "teatro",
+   "lugar": "palacio-sonia-cabral",
+   "inicio": "2026-12-18T19:30",
+   "fim": "2026-12-18T20:30",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 23,99"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/a-folia-do-deus-menino/3677161"
+   }
+  },
+  {
+   "id": "concerto-de-natal-orquestra-sinfonica-do-1218-2000",
+   "titulo": "Concerto de Natal: Orquestra Sinfônica do ES e Leila Pinheiro",
+   "tipo": "musica",
+   "lugar": "sesc-gloria",
+   "inicio": "2026-12-18T20:00",
+   "fim": "2026-12-18T21:00",
+   "detalhe": "Teatro Glória",
+   "preco": {
+    "gratis": false,
+    "texto": "Ingresso pago"
+   },
+   "fonte": {
+    "nome": "Lets.events (Sesc)",
+    "url": "https://lets.events/e/concerto-de-natal-oses-e-leila-pinheiro-84/"
+   }
+  },
+  {
+   "id": "criss-paiva-1218-2100",
+   "titulo": "Criss Paiva",
+   "tipo": "teatro",
+   "lugar": "joker",
+   "inicio": "2026-12-18T21:00",
+   "fim": "2026-12-18T22:30",
+   "detalhe": "Stand-up",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 55"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/criss-paiva-em-vila-velha-es-stand-up-comedy/3651227"
+   }
+  },
+  {
+   "id": "mundo-encantado-2000-1218-2200",
+   "titulo": "Mundo Encantado 2000",
+   "tipo": "festa",
+   "lugar": "correria",
+   "inicio": "2026-12-18T22:00",
+   "fim": null,
+   "preco": {
+    "gratis": null,
+    "texto": "Preço não informado"
+   },
+   "fonte": {
+    "nome": "Instagram @correriamusicbar",
+    "url": "https://www.instagram.com/correriamusicbar/p/DezQccHln7w/"
+   }
+  },
+  {
+   "id": "forrozada-boa-de-fim-de-ano-1218-2200",
+   "titulo": "Forrozada Boa de Fim de Ano",
+   "tipo": "musica",
+   "lugar": "recreio-dos-olhos",
+   "inicio": "2026-12-18T22:00",
+   "fim": "2026-12-19T04:00",
+   "detalhe": "Diego Oliveira, Forrofiá e DJ Lara Aredes",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 43,99"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/forrozada-boa-de-fim-de-ano-diego-oliveira-forrofia-dj-lara-aredes/3655669"
+   }
+  },
+  {
+   "id": "bye-bye-26-nalapa-1218-2200",
+   "titulo": "Bye Bye 26 Nalapa",
+   "tipo": "festa",
+   "lugar": "nalapa",
+   "inicio": "2026-12-18T22:00",
+   "fim": "2026-12-19T04:00",
+   "detalhe": "Bero e Frazão",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 28,99"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/bye-bye-26-nalapa/3677924"
+   }
+  },
+  {
+   "id": "garimpei-encontro-de-brechos-1219-0800",
+   "titulo": "Garimpei! Encontro de Brechós",
+   "tipo": "feira",
+   "lugar": "conjunto-dos-estados",
+   "inicio": "2026-12-19T08:00",
+   "fim": "2026-12-19T18:00",
+   "detalhe": "Especial de Natal",
+   "preco": {
+    "gratis": null,
+    "texto": "Preço não informado"
+   },
+   "fonte": {
+    "nome": "Instagram @brechojardimdapenha",
+    "url": "https://www.instagram.com/brechojardimdapenha/p/Dg0ZKnosVnI/"
+   }
+  },
+  {
+   "id": "feira-capixaba-do-vinil-grande-encerrame-1219-1000",
+   "titulo": "Feira Capixaba do Vinil: Grande Encerramento",
+   "tipo": "feira",
+   "lugar": "masterplace",
+   "inicio": "2026-12-19T10:00",
+   "fim": "2026-12-19T17:00",
+   "detalhe": "DJ ao vivo e sorteio às 17h",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Instagram @feiracapixabadovinil",
+    "url": "https://www.instagram.com/feiracapixabadovinil/p/Dg5C9QWRbPM/"
+   }
+  },
+  {
+   "id": "cine-descoberta-1219-1230",
+   "titulo": "Cine Descoberta",
+   "tipo": "cinema",
+   "lugar": "sesc-gloria",
+   "inicio": "2026-12-19T12:30",
+   "fim": "2026-12-19T13:20",
+   "detalhe": "Festival de Filmes de Ciência · Sala Marien Calixte, 3º andar",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Lets.events (Sesc)",
+    "url": "https://lets.events/e/sessao-cine-descoberta-festival-de-filmes-de-ciencia-2026-cine-sesc-gloria-3/"
+   }
+  },
+  {
+   "id": "panorama-espirito-santo-programa-d-1219-1430",
+   "titulo": "Panorama Espírito Santo, programa D",
+   "tipo": "cinema",
+   "lugar": "sesc-gloria",
+   "inicio": "2026-12-19T14:30",
+   "fim": "2026-12-19T15:30",
+   "detalhe": "9ª Mostra Sesc de Cinema · Sala Marien Calixte, 3º andar",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Lets.events (Sesc)",
+    "url": "https://lets.events/e/panorama-espirito-santo-programa-d-9-mostra-sesc-de-cinema-cine-sesc-gloria-2/"
+   }
+  },
+  {
+   "id": "era-uma-vez-na-natureza-1219-1530",
+   "titulo": "Era uma Vez na Natureza",
+   "tipo": "cinema",
+   "lugar": "sesc-gloria",
+   "inicio": "2026-12-19T15:30",
+   "fim": "2026-12-19T16:10",
+   "detalhe": "Festival de Filmes de Ciência · Sala Cariê Lindenberg, 2º andar",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Lets.events (Sesc)",
+    "url": "https://lets.events/e/sessao-era-uma-vez-na-natureza-festival-de-filmes-de-ciencia-2026-cine-sesc-gloria-4/"
+   }
+  },
+  {
+   "id": "aura-ascension-1219-1600",
+   "titulo": "Aura Ascension",
+   "tipo": "festa",
+   "lugar": "oasis",
+   "inicio": "2026-12-19T16:00",
+   "fim": null,
+   "detalhe": "Antdot, Unfazed e Camila Jun",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 80"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/aura-ascension/3635825"
+   }
+  },
+  {
+   "id": "planeta-animal-1219-1730",
+   "titulo": "Planeta Animal",
+   "tipo": "cinema",
+   "lugar": "sesc-gloria",
+   "inicio": "2026-12-19T17:30",
+   "fim": "2026-12-19T18:30",
+   "detalhe": "Festival de Filmes de Ciência · Sala Marien Calixte, 3º andar",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Lets.events (Sesc)",
+    "url": "https://lets.events/e/sessao-planeta-animal-festival-de-filmes-de-ciencia-2026-cine-sesc-gloria-2/"
+   }
+  },
+  {
+   "id": "batalha-do-semaforo-a-ultima-de-2026-1219-1730",
+   "titulo": "Batalha do Semáforo: a última de 2026",
+   "tipo": "rima",
+   "lugar": "rua-elisa-maria",
+   "inicio": "2026-12-19T17:30",
+   "fim": null,
+   "detalhe": "Em duplas",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Instagram @batalhadosemaforo",
+    "url": "https://www.instagram.com/batalhadosemaforo/"
+   },
+   "aviso": "Desta vez é em Guriri. O ponto de costume é o Sítio Histórico do Porto, aos sábados, 18h."
+  },
+  {
+   "id": "lilian-lomeu-sambaxe-1219-1800",
+   "titulo": "Lilian Lomeu: Sambaxé",
+   "tipo": "samba",
+   "lugar": "casa-de-bamba",
+   "inicio": "2026-12-19T18:00",
+   "fim": null,
+   "preco": {
+    "gratis": false,
+    "texto": "Couvert de R$ 20"
+   },
+   "fonte": {
+    "nome": "Instagram @casadebambavix",
+    "url": "https://www.instagram.com/casadebambavix/p/Dg7Qym_oIQz/"
+   }
+  },
+  {
+   "id": "a-moqueca-e-aqui-paulo-bolzan-e-flor-de--1219-1800",
+   "titulo": "A Moqueca é Aqui!: Paulo Bolzan e Flor de Cactus",
+   "tipo": "tradicao",
+   "lugar": "praca-calil-miguel",
+   "inicio": "2026-12-19T18:00",
+   "fim": "2026-12-20T01:00",
+   "detalhe": "19h Paulo Bolzan, 22h Banda Flor de Cactus",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Instagram @iririvivo",
+    "url": "https://www.instagram.com/iririvivo/p/DgiWddpMpEY/"
+   }
+  },
+  {
+   "id": "desfile-das-bandas-de-congo-mirim-1219-1800",
+   "titulo": "Desfile das Bandas de Congo Mirim",
+   "tipo": "tradicao",
+   "lugar": "matriz-da-serra",
+   "inicio": "2026-12-19T18:00",
+   "fim": null,
+   "detalhe": "Festa de São Benedito, 181 anos",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Associação das Bandas de Congo da Serra",
+    "url": "https://abcserra.org.br/publicacao/festa-de-sao-benedito-2026"
+   }
+  },
+  {
+   "id": "oeste-outra-vez-1219-1830",
+   "titulo": "Oeste Outra Vez",
+   "tipo": "cinema",
+   "lugar": "sesc-gloria",
+   "inicio": "2026-12-19T18:30",
+   "fim": "2026-12-19T20:10",
+   "detalhe": "Repescagem Cine Sesc · Sala Cariê Lindenberg, 2º andar",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Lets.events (Sesc)",
+    "url": "https://lets.events/e/oeste-outra-vez-respecagem-2026-cine-sesc-gloria-3/"
+   }
+  },
+  {
+   "id": "explosao-no-natal-de-rigenberger-1219-1830",
+   "titulo": "Explosão no Natal de Rigenberger",
+   "tipo": "teatro",
+   "lugar": "arautos",
+   "inicio": "2026-12-19T18:30",
+   "fim": "2026-12-19T21:00",
+   "detalhe": "Grande Teatro de Natal",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 16,49"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/gran-teatro-de-natal-explosao-no-natal-de-rigenberger/3662657"
+   }
+  },
+  {
+   "id": "juggnae-edicao-de-natal-1219-1900",
+   "titulo": "Juggnae, edição de Natal",
+   "tipo": "festa",
+   "lugar": "dionisio-rosendo",
+   "inicio": "2026-12-19T19:00",
+   "fim": "2026-12-20T01:00",
+   "detalhe": "Trap",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 18,99"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/juggnae-edicao-de-natal/3660600"
+   }
+  },
+  {
+   "id": "o-admiravel-amanha-1219-1930",
+   "titulo": "O Admirável Amanhã",
+   "tipo": "teatro",
+   "lugar": "sesc-gloria",
+   "inicio": "2026-12-19T19:30",
+   "fim": "2026-12-19T20:30",
+   "detalhe": "Cena Local · Teatro Virgínia Tamanini",
+   "preco": {
+    "gratis": false,
+    "texto": "R$ 13 a R$ 20"
+   },
+   "fonte": {
+    "nome": "Lets.events (Sesc)",
+    "url": "https://lets.events/e/cena-local-o-admiravel-amanha-2/"
+   }
+  },
+  {
+   "id": "batalha-da-gloria-the-last-dance-26-1219-1930",
+   "titulo": "Batalha da Glória: The Last Dance 26",
+   "tipo": "rima",
+   "lugar": "praca-da-garoto",
+   "inicio": "2026-12-19T19:30",
+   "fim": null,
+   "detalhe": "Trios intermunicipais, a última do ano",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Instagram @batalhadagloriaoficial",
+    "url": "https://www.instagram.com/batalhadagloriaoficial/p/DgnSrQCB6_R/"
+   }
+  },
+  {
+   "id": "la-la-land-as-estacoes-da-vida-1219-2000",
+   "titulo": "La La Land: as Estações da Vida",
+   "tipo": "teatro",
+   "lugar": "vila-de-natal-anchieta",
+   "inicio": "2026-12-19T20:00",
+   "fim": null,
+   "detalhe": "Dança, programa Anchieta Rumo ao Futuro",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Instagram @semej.anchieta",
+    "url": "https://www.instagram.com/semej.anchieta/p/DgnjgZ8mR0Y/"
+   }
+  },
+  {
+   "id": "criss-paiva-1219-2030",
+   "titulo": "Criss Paiva",
+   "tipo": "teatro",
+   "lugar": "palacio-sonia-cabral",
+   "inicio": "2026-12-19T20:30",
+   "fim": "2026-12-19T22:00",
+   "detalhe": "Stand-up · Sala Milson Henriques",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 55"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/criss-paiva-em-vitoria-es-stand-up-comedy/3651213"
+   }
+  },
+  {
+   "id": "pop-funk-especial-ensaios-de-verao-1219-2100",
+   "titulo": "Pop&Funk+ Especial Ensaios de Verão",
+   "tipo": "festa",
+   "lugar": "clube-a",
+   "inicio": "2026-12-19T21:00",
+   "fim": "2026-12-20T07:00",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 28,99"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/pop-funk-especial-ensaios-de-verao-anitta-e-ivete-sangalo/3669403"
+   }
+  },
+  {
+   "id": "fil-santos-teto-preto-1219-2100",
+   "titulo": "Fil Santos: Teto Preto",
+   "tipo": "teatro",
+   "lugar": "joker",
+   "inicio": "2026-12-19T21:00",
+   "fim": "2026-12-19T23:00",
+   "detalhe": "Stand-up",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 33,99"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/fil-santos-em-teto-preto-stand-up-comedy/3655783"
+   }
+  },
+  {
+   "id": "forro-do-correria-11-anos-1219-2200",
+   "titulo": "Forró do Correria: 11 anos",
+   "tipo": "musica",
+   "lugar": "correria",
+   "inicio": "2026-12-19T22:00",
+   "fim": null,
+   "detalhe": "Gustavo Pingão, Trio Potiguá, Luiz Marreta, Ale Alves, Maik Clandestino e DJ Jhony",
+   "preco": {
+    "gratis": null,
+    "texto": "Preço não informado"
+   },
+   "fonte": {
+    "nome": "Meaple",
+    "url": "https://meaple.com.br/correria/forro-do-correria-11-anos"
+   }
+  },
+  {
+   "id": "fincada-do-mastro-de-sao-domingos-1220",
+   "titulo": "Fincada do Mastro de São Domingos",
+   "tipo": "tradicao",
+   "lugar": "mestre-domingos",
+   "inicio": "2026-12-20",
+   "fim": null,
+   "detalhe": "Bandas de congo da ABC Guarapari",
+   "preco": {
+    "gratis": null,
+    "texto": "Preço não informado"
+   },
+   "fonte": {
+    "nome": "Mapa Cultural ES",
+    "url": "https://mapa.cultura.es.gov.br/evento/2261/"
+   },
+   "aviso": "A fonte confirma o dia, mas não diz o horário."
+  },
+  {
+   "id": "serie-familias-temas-de-desenhos-animado-1220-1100",
+   "titulo": "Série Famílias: temas de desenhos animados",
+   "tipo": "musica",
+   "lugar": "theatro-carlos-gomes",
+   "inicio": "2026-12-20T11:00",
+   "fim": null,
+   "detalhe": "Orquestra Sinfônica do ES",
+   "preco": {
+    "gratis": false,
+    "texto": "R$ 15 a R$ 30"
+   },
+   "fonte": {
+    "nome": "Secult ES",
+    "url": "https://secult.es.gov.br/theatro-carlos-gomes-confira-a-programacao-semanal-de-16-a-20-de-dezembro"
+   }
+  },
+  {
+   "id": "rave-do-samba-a-ultima-do-ano-1220-1100",
+   "titulo": "Rave do Samba: a última do ano",
+   "tipo": "samba",
+   "lugar": "casa-de-bamba",
+   "inicio": "2026-12-20T11:00",
+   "fim": "2026-12-20T23:00",
+   "detalhe": "12 horas de samba, 3 rodas",
+   "preco": {
+    "gratis": null,
+    "texto": "Preço não informado"
+   },
+   "fonte": {
+    "nome": "Instagram @casadebambavix",
+    "url": "https://www.instagram.com/casadebambavix/p/Dg8DpE2Nff6/"
+   }
+  },
+  {
+   "id": "panela-e-zilda-convidam-1220-1400",
+   "titulo": "Panela e Zilda Convidam",
+   "tipo": "samba",
+   "lugar": "mercado-da-capixaba",
+   "inicio": "2026-12-20T14:00",
+   "fim": null,
+   "detalhe": "Juninho Thybau, PC Macabu, Resenha do Jaca, Lobos do Samba e mais",
+   "preco": {
+    "gratis": false,
+    "texto": "Ingresso pago"
+   },
+   "fonte": {
+    "nome": "Instagram @botecodapanela",
+    "url": "https://www.instagram.com/botecodapanela/p/DggN38YhhM7/"
+   }
+  },
+  {
+   "id": "chapeuzinho-vermelho-1220-1600",
+   "titulo": "Chapeuzinho Vermelho",
+   "tipo": "teatro",
+   "lugar": "teatro-campaneli",
+   "inicio": "2026-12-20T16:00",
+   "fim": "2026-12-20T17:00",
+   "detalhe": "Infantil",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 35"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/chapeuzinho-vermelho/3682621"
+   }
+  },
+  {
+   "id": "fluxo-442-1220-1600",
+   "titulo": "Fluxo 442",
+   "tipo": "festa",
+   "lugar": "sportbar-442",
+   "inicio": "2026-12-20T16:00",
+   "fim": "2026-12-20T22:30",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 23,99"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/fluxo-442/3682746"
+   }
+  },
+  {
+   "id": "a-moqueca-e-aqui-pagode-do-sulinho-1220-1800",
+   "titulo": "A Moqueca é Aqui!: Pagode do Sulinho",
+   "tipo": "tradicao",
+   "lugar": "praca-calil-miguel",
+   "inicio": "2026-12-20T18:00",
+   "fim": "2026-12-20T23:00",
+   "detalhe": "19h Pagode do Sulinho",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Instagram @iririvivo",
+    "url": "https://www.instagram.com/iririvivo/p/DgiWddpMpEY/"
+   }
+  },
+  {
+   "id": "um-novo-coracao-no-natal-1220-1800",
+   "titulo": "Um Novo Coração no Natal",
+   "tipo": "teatro",
+   "lugar": "batista-itaparica",
+   "inicio": "2026-12-20T18:00",
+   "fim": "2026-12-20T20:00",
+   "detalhe": "Musical de Natal",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/musical-de-natal-2026-um-novo-coracao-no-natal/3678962"
+   }
+  },
+  {
+   "id": "concerto-de-natal-orquestra-sonatha-1221-2000",
+   "titulo": "Concerto de Natal: Orquestra Sonatha",
+   "tipo": "musica",
+   "lugar": "sesc-linhares",
+   "inicio": "2026-12-21T20:00",
+   "fim": null,
+   "detalhe": "Palco Sesc",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis, com retirada de ingresso"
+   },
+   "fonte": {
+    "nome": "Sesc ES",
+    "url": "https://sesc-es.com.br/evento/concerto-de-natal-orquestra-sonatha-2/"
+   }
+  },
+  {
+   "id": "algazarra-coral-para-sempre-algazarra-1222-2000",
+   "titulo": "Algazarra Coral: Para Sempre Algazarra",
+   "tipo": "musica",
+   "lugar": "sesc-gloria",
+   "inicio": "2026-12-22T20:00",
+   "fim": "2026-12-22T21:30",
+   "detalhe": "Teatro Glória",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Lets.events (Sesc)",
+    "url": "https://lets.events/e/parceria-algazarra-coral-martinho-lutero-galati-15-anos-para-sempre-algazarra/"
+   }
+  },
+  {
+   "id": "arvore-que-canta-1222-2000",
+   "titulo": "Árvore que Canta",
+   "tipo": "musica",
+   "lugar": "pib-vitoria",
+   "inicio": "2026-12-22T20:00",
+   "fim": "2026-12-22T21:30",
+   "detalhe": "Coral de Natal",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/arvore-que-canta-2026-22-12/3678772"
+   }
+  },
+  {
+   "id": "selvagens-1223-1500",
+   "titulo": "Selvagens",
+   "tipo": "cinema",
+   "lugar": "sesc-gloria",
+   "inicio": "2026-12-23T15:00",
+   "fim": "2026-12-23T16:30",
+   "detalhe": "Repescagem Cine Sesc · Sala Marien Calixte, 3º andar",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Lets.events (Sesc)",
+    "url": "https://lets.events/e/selvagens-repescagem-2026-cine-sesc-gloria-3/"
+   }
+  },
+  {
+   "id": "predio-vazio-1223-1830",
+   "titulo": "Prédio Vazio",
+   "tipo": "cinema",
+   "lugar": "sesc-gloria",
+   "inicio": "2026-12-23T18:30",
+   "fim": "2026-12-23T19:50",
+   "detalhe": "Repescagem Cine Sesc · Sala Marien Calixte, 3º andar",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Lets.events (Sesc)",
+    "url": "https://lets.events/e/predio-vazio-repescagem-2026-cine-sesc-gloria-5/"
+   }
+  },
+  {
+   "id": "folhas-de-outono-1223-1900",
+   "titulo": "Folhas de Outono",
+   "tipo": "cinema",
+   "lugar": "sesc-gloria",
+   "inicio": "2026-12-23T19:00",
+   "fim": "2026-12-23T20:25",
+   "detalhe": "Repescagem Cine Sesc · Sala Cariê Lindenberg, 2º andar",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Lets.events (Sesc)",
+    "url": "https://lets.events/e/folhas-de-outono-repescagem-2026-cine-sesc-gloria-2/"
+   }
+  },
+  {
+   "id": "alvorada-de-natal-com-congo-1224-0500",
+   "titulo": "Alvorada de Natal com congo",
+   "tipo": "tradicao",
+   "lugar": "matriz-da-serra",
+   "inicio": "2026-12-24T05:00",
+   "fim": null,
+   "detalhe": "Festa de São Benedito, 181 anos. Banda de Congo Konshaça e Banda Estrela dos Artistas. Missa às 19h30",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Associação das Bandas de Congo da Serra",
+    "url": "https://abcserra.org.br/publicacao/festa-de-sao-benedito-2026"
+   }
+  },
+  {
+   "id": "samba-dos-bentos-24-edicao-1225-1500",
+   "titulo": "Samba dos Bentos, 24ª edição",
+   "tipo": "samba",
+   "lugar": "praca-dos-bentos",
+   "inicio": "2026-12-25T15:00",
+   "fim": "2026-12-25T22:00",
+   "detalhe": "Roda de samba e DJ",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/samba-dos-bentos-24a-edicao/3678452"
+   }
+  },
+  {
+   "id": "castanheiras-360-1225-1500",
+   "titulo": "Castanheiras 360º",
+   "tipo": "festa",
+   "lugar": "bolsao-moreno",
+   "inicio": "2026-12-25T15:00",
+   "fim": "2026-12-25T22:00",
+   "detalhe": "Música, comida típica e cerveja artesanal",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/castanheiras-360o-sexta-feira/3672091"
+   }
+  },
+  {
+   "id": "puxada-do-navio-palermo-1225-1700",
+   "titulo": "Puxada do Navio Palermo",
+   "tipo": "tradicao",
+   "lugar": "matriz-da-serra",
+   "inicio": "2026-12-25T17:00",
+   "fim": null,
+   "detalhe": "Festa de São Benedito, 181 anos. 17h missa e procissão, 20h puxada com bandas de congo",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Associação das Bandas de Congo da Serra",
+    "url": "https://abcserra.org.br/publicacao/festa-de-sao-benedito-2026"
+   }
+  },
+  {
+   "id": "arvore-que-canta-1225-1900",
+   "titulo": "Árvore que Canta",
+   "tipo": "musica",
+   "lugar": "pib-vitoria",
+   "inicio": "2026-12-25T19:00",
+   "fim": "2026-12-25T21:00",
+   "detalhe": "Coral de Natal",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/arvore-que-canta-2026-25-12/3665086"
+   }
+  },
+  {
+   "id": "sunset-experience-1226-1500",
+   "titulo": "Sunset Experience",
+   "tipo": "festa",
+   "lugar": "boca-da-baleia",
+   "inicio": "2026-12-26T15:00",
+   "fim": null,
+   "detalhe": "DJ Tallys Brega, Abertura de Verão",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Instagram @anchietaturismo",
+    "url": "https://www.instagram.com/anchietaturismo/p/Dg7kajexwUN/"
+   }
+  },
+  {
+   "id": "castanheiras-360-1226-1500",
+   "titulo": "Castanheiras 360º",
+   "tipo": "festa",
+   "lugar": "bolsao-moreno",
+   "inicio": "2026-12-26T15:00",
+   "fim": "2026-12-26T22:00",
+   "detalhe": "Música, comida típica e cerveja artesanal",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/castanheiras-360o-sabado/3672095"
+   }
+  },
+  {
+   "id": "verao-tradicao-no-forro-da-padaria-1226-1700",
+   "titulo": "Verão Tradição no Forró da Padaria",
+   "tipo": "musica",
+   "lugar": "forro-da-padaria",
+   "inicio": "2026-12-26T17:00",
+   "fim": "2027-01-03T23:59",
+   "detalhe": "Forró, até 3 de janeiro",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 148,50"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/verao-tradicao-no-forro-da-padaria-itaunas-es/3631597"
+   }
+  },
+  {
+   "id": "puxada-e-fincada-do-mastro-1226-1830",
+   "titulo": "Puxada e Fincada do Mastro",
+   "tipo": "tradicao",
+   "lugar": "matriz-da-serra",
+   "inicio": "2026-12-26T18:30",
+   "fim": null,
+   "detalhe": "Festa de São Benedito, 181 anos. 18h30 puxada, 21h fincada do mastro e fogos",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Associação das Bandas de Congo da Serra",
+    "url": "https://abcserra.org.br/publicacao/festa-de-sao-benedito-2026"
+   }
+  },
+  {
+   "id": "e9-convida-bday-do-sensei-1226-1900",
+   "titulo": "E9 Convida: BDay do Sensei",
+   "tipo": "rima",
+   "lugar": "praca-dos-ipes",
+   "inicio": "2026-12-26T19:00",
+   "fim": null,
+   "detalhe": "Inscrição de MCs às 18h30",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Instagram @elemento9convida",
+    "url": "https://www.instagram.com/elemento9convida/p/Dgw8V8YhXII/"
+   }
+  },
+  {
+   "id": "espirito-rock-um-tributo-a-cultura-do-es-1226-1900",
+   "titulo": "Espírito Rock: um tributo à cultura do ES",
+   "tipo": "musica",
+   "lugar": "motor-rockers",
+   "inicio": "2026-12-26T19:00",
+   "fim": "2026-12-26T23:00",
+   "detalhe": "Macacko e DJ Kalunga",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 44"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/espirito-rock-um-tributo-a-cultura-do-es-macacko-dj-kalunga/3651995"
+   }
+  },
+  {
+   "id": "arvore-que-canta-1226-1900",
+   "titulo": "Árvore que Canta",
+   "tipo": "musica",
+   "lugar": "pib-vitoria",
+   "inicio": "2026-12-26T19:00",
+   "fim": "2026-12-26T21:00",
+   "detalhe": "Coral de Natal",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/arvore-que-canta-2026-26-12/3676506"
+   }
+  },
+  {
+   "id": "retrospectiva-2026-1226-1900",
+   "titulo": "Retrospectiva 2026",
+   "tipo": "teatro",
+   "lugar": "joker",
+   "inicio": "2026-12-26T19:00",
+   "fim": "2026-12-26T23:00",
+   "detalhe": "Stand-up",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/retrospectiva-2026/3679498"
+   }
+  },
+  {
+   "id": "amy-winehouse-e-cazuza-1226-1900",
+   "titulo": "Amy Winehouse e Cazuza",
+   "tipo": "musica",
+   "lugar": "planet-rock",
+   "inicio": "2026-12-26T19:00",
+   "fim": "2026-12-26T23:59",
+   "detalhe": "Tributo",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 33,99"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/amy-winniehouse-e-cazuza-em-sao-mateus/3611648"
+   }
+  },
+  {
+   "id": "opera-aberta-1226-2000",
+   "titulo": "Ópera Aberta",
+   "tipo": "musica",
+   "lugar": "sesc-aracruz",
+   "inicio": "2026-12-26T20:00",
+   "fim": null,
+   "detalhe": "Classificação 12 anos",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis, com retirada de ingresso"
+   },
+   "fonte": {
+    "nome": "Sesc ES",
+    "url": "https://sesc-es.com.br/evento/opera-aberta-3/"
+   },
+   "aviso": "O site do Sesc mostra duas datas, 26 e 28/12. Confirme antes de ir."
+  },
+  {
+   "id": "alexandre-pires-pagonejo-bao-1226-2000",
+   "titulo": "Alexandre Pires: Pagonejo Bão",
+   "tipo": "musica",
+   "lugar": "praia-central-anchieta",
+   "inicio": "2026-12-26T20:00",
+   "fim": null,
+   "detalhe": "Abertura de Verão. 20h Karol e Matheus, 22h Alexandre Pires",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Instagram @anchietaturismo",
+    "url": "https://www.instagram.com/anchietaturismo/p/Dg7kajexwUN/"
+   }
+  },
+  {
+   "id": "linkin-party-1226-2200",
+   "titulo": "Linkin Party",
+   "tipo": "festa",
+   "lugar": "correria",
+   "inicio": "2026-12-26T22:00",
+   "fim": null,
+   "preco": {
+    "gratis": null,
+    "texto": "Preço não informado"
+   },
+   "fonte": {
+    "nome": "Instagram @correriamusicbar",
+    "url": "https://www.instagram.com/correriamusicbar/"
+   }
+  },
+  {
+   "id": "paraiso-alucinado-reveillon-itaunas-1226-2300",
+   "titulo": "Paraíso Alucinado: Réveillon Itaúnas",
+   "tipo": "festa",
+   "lugar": "buraco-do-tatu",
+   "inicio": "2026-12-26T23:00",
+   "fim": "2027-01-03T07:00",
+   "detalhe": "Até 3 de janeiro",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 332,64"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/paraiso-alucinado-reveillon-itaunas-2027/3516018"
+   }
+  },
+  {
+   "id": "castanheiras-360-1227-1200",
+   "titulo": "Castanheiras 360º",
+   "tipo": "festa",
+   "lugar": "bolsao-moreno",
+   "inicio": "2026-12-27T12:00",
+   "fim": "2026-12-27T22:00",
+   "detalhe": "Música, comida típica e cerveja artesanal",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/castanheiras-360o-domingo/3672100"
+   }
+  },
+  {
+   "id": "desfile-das-bandas-de-congo-1227-1800",
+   "titulo": "Desfile das Bandas de Congo",
+   "tipo": "tradicao",
+   "lugar": "matriz-da-serra",
+   "inicio": "2026-12-27T18:00",
+   "fim": null,
+   "detalhe": "Festa de São Benedito, 181 anos. 19h missa, shows às 21h30 e 22h30",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Associação das Bandas de Congo da Serra",
+    "url": "https://abcserra.org.br/publicacao/festa-de-sao-benedito-2026"
+   }
+  },
+  {
+   "id": "abertura-do-verao-na-nova-orla-1227-1800",
+   "titulo": "Abertura do verão na Nova Orla",
+   "tipo": "musica",
+   "lugar": "orla-de-cariacica",
+   "inicio": "2026-12-27T18:00",
+   "fim": null,
+   "detalhe": "Felipe Brava, Padre Anderson Gomes e mais",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "A Tribuna",
+    "url": "https://tribunaonline.com.br/cotidiano/reveillon-2027-grande-vitoria/"
+   }
+  },
+  {
+   "id": "arvore-que-canta-1227-1900",
+   "titulo": "Árvore que Canta",
+   "tipo": "musica",
+   "lugar": "pib-vitoria",
+   "inicio": "2026-12-27T19:00",
+   "fim": "2026-12-27T21:00",
+   "detalhe": "Coral de Natal",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/arvore-que-canta-2026-27-12/3676528"
+   }
+  },
+  {
+   "id": "pedro-brian-minha-vida-como-evangelico-1227-1900",
+   "titulo": "Pedro Brian: Minha Vida como Evangélico",
+   "tipo": "teatro",
+   "lugar": "joker",
+   "inicio": "2026-12-27T19:00",
+   "fim": "2026-12-27T23:30",
+   "detalhe": "Stand-up",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 18,99"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/minha-vida-como-evangelico-pedro-brian/3675340"
+   }
+  },
+  {
+   "id": "papazoni-em-guriri-1231",
+   "titulo": "Papazoni em Guriri",
+   "tipo": "musica",
+   "lugar": "guriri",
+   "inicio": "2026-12-31",
+   "fim": null,
+   "detalhe": "Verão Guriri 2027",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Folha Vitória",
+    "url": "https://www.folhavitoria.com.br/agenda-de-eventos/claudia-leitte-biquini-cavadao-e-leo-santana-veja-os-shows-gratuitos-do-verao-guriri-2027/"
+   },
+   "aviso": "A prefeitura confirmou o dia, mas ainda não o horário."
+  },
+  {
+   "id": "reveillon-trancoso-1231-2000",
+   "titulo": "Réveillon Trancoso",
+   "tipo": "festa",
+   "lugar": "trancoso",
+   "inicio": "2026-12-31T20:00",
+   "fim": "2027-01-01T01:30",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 55"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/reveillon-trancoso/3676382"
+   }
+  },
+  {
+   "id": "reveillon-de-vitoria-em-camburi-1231-2100",
+   "titulo": "Réveillon de Vitória em Camburi",
+   "tipo": "festa",
+   "lugar": "praia-de-camburi",
+   "inicio": "2026-12-31T21:00",
+   "fim": null,
+   "detalhe": "21h Pele Morena, 23h Netto Brito. Na altura da Av. Adalberto Simão Nader",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Folha Vitória",
+    "url": "https://www.folhavitoria.com.br/agenda-de-eventos/reveillon-de-vitoria-tera-kamisa-10-netto-brito-e-queima-de-fogos-veja-a-programacao/"
+   }
+  },
+  {
+   "id": "reveillon-de-vitoria-na-ilha-das-caieira-1231-2100",
+   "titulo": "Réveillon de Vitória na Ilha das Caieiras",
+   "tipo": "festa",
+   "lugar": "ilha-das-caieiras",
+   "inicio": "2026-12-31T21:00",
+   "fim": null,
+   "detalhe": "21h Samba Crioulo, 23h Kamisa 10",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Folha Vitória",
+    "url": "https://www.folhavitoria.com.br/agenda-de-eventos/reveillon-de-vitoria-tera-kamisa-10-netto-brito-e-queima-de-fogos-veja-a-programacao/"
+   }
+  },
+  {
+   "id": "reveillon-midnight-1231-2100",
+   "titulo": "Réveillon Midnight",
+   "tipo": "festa",
+   "lugar": "the-bank",
+   "inicio": "2026-12-31T21:00",
+   "fim": "2027-01-01T05:00",
+   "detalhe": "18 anos",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 396"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/reveillon-2027-midnight-the-bank-18/3676649"
+   }
+  },
+  {
+   "id": "reveillon-cais-7-1231-2100",
+   "titulo": "Réveillon Cais 7",
+   "tipo": "festa",
+   "lugar": "cais-7",
+   "inicio": "2026-12-31T21:00",
+   "fim": "2027-01-01T04:00",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 220"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/reveillon-cais-7-2027/3658972"
+   }
+  },
+  {
+   "id": "reveillon-imperador-1231-2100",
+   "titulo": "Réveillon Imperador",
+   "tipo": "festa",
+   "lugar": "imperador",
+   "inicio": "2026-12-31T21:00",
+   "fim": "2027-01-01T06:00",
+   "preco": {
+    "gratis": null,
+    "texto": "Preço não informado"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/reveillon-imperador/3681554"
+   }
+  },
+  {
+   "id": "reveillon-fluente-1231-2300",
+   "titulo": "Réveillon Fluente",
+   "tipo": "festa",
+   "lugar": "fluente",
+   "inicio": "2026-12-31T23:00",
+   "fim": "2027-01-01T05:00",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 55"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/reveillon-fluente-2027/3666927"
+   }
+  },
+  {
+   "id": "claudia-leitte-em-guriri-0101",
+   "titulo": "Claudia Leitte em Guriri",
+   "tipo": "musica",
+   "lugar": "guriri",
+   "inicio": "2027-01-01",
+   "fim": null,
+   "detalhe": "Verão Guriri 2027",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Folha Vitória",
+    "url": "https://www.folhavitoria.com.br/agenda-de-eventos/claudia-leitte-biquini-cavadao-e-leo-santana-veja-os-shows-gratuitos-do-verao-guriri-2027/"
+   },
+   "aviso": "A prefeitura confirmou o dia, mas ainda não o horário."
+  },
+  {
+   "id": "a-primeira-do-ano-after-da-virada-0101-0100",
+   "titulo": "A Primeira do Ano: after da virada",
+   "tipo": "festa",
+   "lugar": "bolt",
+   "inicio": "2027-01-01T01:00",
+   "fim": "2027-01-01T07:00",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 44"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/a-primeira-do-ano-after-da-virada-bolt-2027/3667945"
+   }
+  },
+  {
+   "id": "jammil-0101-2200",
+   "titulo": "Jammil",
+   "tipo": "musica",
+   "lugar": "praia-central-anchieta",
+   "inicio": "2027-01-01T22:00",
+   "fim": null,
+   "detalhe": "Verão em Anchieta",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Instagram @prefeitura.anchieta",
+    "url": "https://www.instagram.com/prefeitura.anchieta/p/DgcncLPhb6D/"
+   }
+  },
+  {
+   "id": "toque-dez-em-guriri-0102",
+   "titulo": "Toque Dez em Guriri",
+   "tipo": "musica",
+   "lugar": "guriri",
+   "inicio": "2027-01-02",
+   "fim": null,
+   "detalhe": "Verão Guriri 2027",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Folha Vitória",
+    "url": "https://www.folhavitoria.com.br/agenda-de-eventos/claudia-leitte-biquini-cavadao-e-leo-santana-veja-os-shows-gratuitos-do-verao-guriri-2027/"
+   },
+   "aviso": "A prefeitura confirmou o dia, mas ainda não o horário."
+  },
+  {
+   "id": "parangole-0102-2000",
+   "titulo": "Parangolé",
+   "tipo": "musica",
+   "lugar": "praia-de-camburi",
+   "inicio": "2027-01-02T20:00",
+   "fim": null,
+   "detalhe": "Arena de Verão, entre os quiosques 4 e 5. 20h Lilian Lomeu, 22h Parangolé",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "ES Hoje",
+    "url": "https://eshoje.com.br/entretenimento/2026/12/vitoria-tera-noite-de-pagode/"
+   }
+  },
+  {
+   "id": "bau-do-rock-especial-de-ano-novo-0102-2100",
+   "titulo": "Baú do Rock, especial de Ano Novo",
+   "tipo": "musica",
+   "lugar": "correria",
+   "inicio": "2027-01-02T21:00",
+   "fim": null,
+   "detalhe": "Amy Winehouse, Cazuza, anos 70 e 80",
+   "preco": {
+    "gratis": null,
+    "texto": "Preço não informado"
+   },
+   "fonte": {
+    "nome": "Meaple",
+    "url": "https://meaple.com.br/correria/bau-do-rock-especial-de-ano-novo"
+   }
+  },
+  {
+   "id": "belo-em-guriri-0103",
+   "titulo": "Belo em Guriri",
+   "tipo": "musica",
+   "lugar": "guriri",
+   "inicio": "2027-01-03",
+   "fim": null,
+   "detalhe": "Verão Guriri 2027",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Folha Vitória",
+    "url": "https://www.folhavitoria.com.br/agenda-de-eventos/claudia-leitte-biquini-cavadao-e-leo-santana-veja-os-shows-gratuitos-do-verao-guriri-2027/"
+   },
+   "aviso": "A prefeitura confirmou o dia, mas ainda não o horário."
+  },
+  {
+   "id": "joao-gomes-0103-1600",
+   "titulo": "João Gomes",
+   "tipo": "musica",
+   "lugar": "campo-itaunas",
+   "inicio": "2027-01-03T16:00",
+   "fim": "2027-01-03T23:00",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 176"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/joao-gomes-em-itaunas-es/3609225"
+   }
+  },
+  {
+   "id": "jota-quest-0103-1900",
+   "titulo": "Jota Quest",
+   "tipo": "musica",
+   "lugar": "praia-de-camburi",
+   "inicio": "2027-01-03T19:00",
+   "fim": null,
+   "detalhe": "Arena de Verão, entre os quiosques 4 e 5. 19h Dona Fran, 21h Jota Quest",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "ES Hoje",
+    "url": "https://eshoje.com.br/entretenimento/2026/12/vitoria-tera-noite-de-pagode/"
+   }
+  },
+  {
+   "id": "biquini-cavadao-em-guriri-0108",
+   "titulo": "Biquini Cavadão em Guriri",
+   "tipo": "musica",
+   "lugar": "guriri",
+   "inicio": "2027-01-08",
+   "fim": null,
+   "detalhe": "Verão Guriri 2027",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Folha Vitória",
+    "url": "https://www.folhavitoria.com.br/agenda-de-eventos/claudia-leitte-biquini-cavadao-e-leo-santana-veja-os-shows-gratuitos-do-verao-guriri-2027/"
+   },
+   "aviso": "A prefeitura confirmou o dia, mas ainda não o horário."
+  },
+  {
+   "id": "pixote-0108-2000",
+   "titulo": "Pixote",
+   "tipo": "samba",
+   "lugar": "praia-de-camburi",
+   "inicio": "2027-01-08T20:00",
+   "fim": null,
+   "detalhe": "Arena de Verão, entre os quiosques 4 e 5. Abertura de Suelen Nascimento",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "ES Hoje",
+    "url": "https://eshoje.com.br/entretenimento/2026/12/vitoria-tera-noite-de-pagode/"
+   }
+  },
+  {
+   "id": "eremita-0108-2000",
+   "titulo": "Eremita",
+   "tipo": "teatro",
+   "lugar": "theatro-carlos-gomes",
+   "inicio": "2027-01-08T20:00",
+   "fim": "2027-01-08T21:00",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 18,99"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/eremita/3675605"
+   }
+  },
+  {
+   "id": "jota-quest-em-guriri-0109",
+   "titulo": "Jota Quest em Guriri",
+   "tipo": "musica",
+   "lugar": "guriri",
+   "inicio": "2027-01-09",
+   "fim": null,
+   "detalhe": "Verão Guriri 2027",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Folha Vitória",
+    "url": "https://www.folhavitoria.com.br/agenda-de-eventos/claudia-leitte-biquini-cavadao-e-leo-santana-veja-os-shows-gratuitos-do-verao-guriri-2027/"
+   },
+   "aviso": "A prefeitura confirmou o dia, mas ainda não o horário."
+  },
+  {
+   "id": "mumuzinho-0109-1800",
+   "titulo": "Mumuzinho",
+   "tipo": "samba",
+   "lugar": "castelhanos",
+   "inicio": "2027-01-09T18:00",
+   "fim": null,
+   "detalhe": "Verão em Anchieta",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Instagram @prefeitura.anchieta",
+    "url": "https://www.instagram.com/prefeitura.anchieta/p/DgdJZWsJlaM/"
+   }
+  },
+  {
+   "id": "theuzinho-0109-2000",
+   "titulo": "Theuzinho",
+   "tipo": "musica",
+   "lugar": "praia-de-camburi",
+   "inicio": "2027-01-09T20:00",
+   "fim": null,
+   "detalhe": "Arena de Verão, entre os quiosques 4 e 5. Forró e arrocha, abertura de Luma",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "ES Hoje",
+    "url": "https://eshoje.com.br/entretenimento/2026/12/arena-de-verao-forro-arrocha/"
+   }
+  },
+  {
+   "id": "satisfaction-2000-0109-2200",
+   "titulo": "Satisfaction 2000",
+   "tipo": "festa",
+   "lugar": "correria",
+   "inicio": "2027-01-09T22:00",
+   "fim": null,
+   "preco": {
+    "gratis": null,
+    "texto": "Preço não informado"
+   },
+   "fonte": {
+    "nome": "Instagram @correriamusicbar",
+    "url": "https://www.instagram.com/correriamusicbar/"
+   }
+  },
+  {
+   "id": "groove-brazuca-0115-2100",
+   "titulo": "Groove Brazuca",
+   "tipo": "musica",
+   "lugar": "correria",
+   "inicio": "2027-01-15T21:00",
+   "fim": null,
+   "preco": {
+    "gratis": null,
+    "texto": "Preço não informado"
+   },
+   "fonte": {
+    "nome": "Instagram @correriamusicbar",
+    "url": "https://www.instagram.com/correriamusicbar/"
+   }
+  },
+  {
+   "id": "helio-de-la-pena-preto-de-neve-0115-2100",
+   "titulo": "Helio de la Peña: Preto de Neve",
+   "tipo": "teatro",
+   "lugar": "cineteatro-das-artes",
+   "inicio": "2027-01-15T21:00",
+   "fim": "2027-01-15T22:00",
+   "detalhe": "Stand-up",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 66"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/helio-de-la-pena-preto-de-neve-sexta-15-de-jan-as-21h-cineteatro-das-artes-vila-velha-es/3595442"
+   }
+  },
+  {
+   "id": "helio-de-la-pena-preto-de-neve-0116-1900",
+   "titulo": "Helio de la Peña: Preto de Neve",
+   "tipo": "teatro",
+   "lugar": "solarium",
+   "inicio": "2027-01-16T19:00",
+   "fim": "2027-01-16T20:00",
+   "detalhe": "Stand-up",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 55"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/helio-de-la-pena-preto-de-neve-sab-16-de-jan-as-19h-cerimonial-solarium-linhares-es/3595457"
+   }
+  },
+  {
+   "id": "puro-suco-0116-2100",
+   "titulo": "Puro Suco",
+   "tipo": "festa",
+   "lugar": "correria",
+   "inicio": "2027-01-16T21:00",
+   "fim": "2027-01-17T03:00",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 33,99"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/puro-suco-em-vila-velha-es/3654954"
+   }
+  },
+  {
+   "id": "leo-santana-em-guriri-0117",
+   "titulo": "Léo Santana em Guriri",
+   "tipo": "musica",
+   "lugar": "guriri",
+   "inicio": "2027-01-17",
+   "fim": null,
+   "detalhe": "Verão Guriri 2027",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Folha Vitória",
+    "url": "https://www.folhavitoria.com.br/agenda-de-eventos/claudia-leitte-biquini-cavadao-e-leo-santana-veja-os-shows-gratuitos-do-verao-guriri-2027/"
+   },
+   "aviso": "A prefeitura confirmou o dia, mas ainda não o horário."
+  },
+  {
+   "id": "latin-papi-0122-2100",
+   "titulo": "Latin Papi",
+   "tipo": "festa",
+   "lugar": "correria",
+   "inicio": "2027-01-22T21:00",
+   "fim": null,
+   "preco": {
+    "gratis": null,
+    "texto": "Preço não informado"
+   },
+   "fonte": {
+    "nome": "Instagram @correriamusicbar",
+    "url": "https://www.instagram.com/correriamusicbar/"
+   }
+  },
+  {
+   "id": "marcos-machado-0122-2100",
+   "titulo": "Marcos Machado",
+   "tipo": "teatro",
+   "lugar": "joker",
+   "inicio": "2027-01-22T21:00",
+   "fim": "2027-01-22T22:45",
+   "detalhe": "Stand-up",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 33,99"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/marcos-machado-show-de-comedia-em-vila-velha/3639621"
+   }
+  },
+  {
+   "id": "samagroove-0123-1400",
+   "titulo": "Samagroove",
+   "tipo": "festa",
+   "lugar": "guriri",
+   "inicio": "2027-01-23T14:00",
+   "fim": "2027-01-23T22:00",
+   "preco": {
+    "gratis": false,
+    "texto": "A partir de R$ 55"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/samagroove-2027/3647844"
+   }
+  },
+  {
+   "id": "carnarock-2027-primeira-noite-0129-2200",
+   "titulo": "CarnaRock 2027, primeira noite",
+   "tipo": "musica",
+   "lugar": "correria",
+   "inicio": "2027-01-29T22:00",
+   "fim": null,
+   "detalhe": "15 bandas em duas noites",
+   "preco": {
+    "gratis": null,
+    "texto": "Preço não informado"
+   },
+   "fonte": {
+    "nome": "Instagram @correriamusicbar",
+    "url": "https://www.instagram.com/correriamusicbar/reel/DghwMZNB7_c/"
+   }
+  },
+  {
+   "id": "xanddy-harmonia-em-guriri-0130",
+   "titulo": "Xanddy Harmonia em Guriri",
+   "tipo": "musica",
+   "lugar": "guriri",
+   "inicio": "2027-01-30",
+   "fim": null,
+   "detalhe": "Verão Guriri 2027",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Folha Vitória",
+    "url": "https://www.folhavitoria.com.br/agenda-de-eventos/claudia-leitte-biquini-cavadao-e-leo-santana-veja-os-shows-gratuitos-do-verao-guriri-2027/"
+   },
+   "aviso": "A prefeitura confirmou o dia, mas ainda não o horário."
+  },
+  {
+   "id": "carnarock-2027-segunda-noite-0130-2200",
+   "titulo": "CarnaRock 2027, segunda noite",
+   "tipo": "musica",
+   "lugar": "correria",
+   "inicio": "2027-01-30T22:00",
+   "fim": null,
+   "detalhe": "15 bandas em duas noites",
+   "preco": {
+    "gratis": null,
+    "texto": "Preço não informado"
+   },
+   "fonte": {
+    "nome": "Instagram @correriamusicbar",
+    "url": "https://www.instagram.com/correriamusicbar/reel/DghwMZNB7_c/"
+   }
+  },
+  {
+   "id": "festival-consciencia-0131-0800",
+   "titulo": "Festival Consciência",
+   "tipo": "rima",
+   "lugar": "campo-do-normilhao",
+   "inicio": "2027-01-31T08:00",
+   "fim": "2027-01-31T20:00",
+   "detalhe": "Rap, batalha, grafite, DJs e feira criativa",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Cena Capixaba",
+    "url": "https://cenacapixaba.com.br/2026/12/festival-gratuito-reune-18-atracoes-da-cultura-de-rua-em-vila-velha/"
+   }
+  }
+ ],
+ "exposicoes": [
+  {
+   "id": "expo-reencontro",
+   "tipo": "exposicao",
+   "titulo": "Reencontro",
+   "detalhe": "25 artistas Tupinikim e Guarani de Aracruz",
+   "lugar": "maes",
+   "ate": "2027-01-10",
+   "horarios": {
+    "0": [
+     "10:00",
+     "16:00"
+    ],
+    "2": [
+     "10:00",
+     "18:00"
+    ],
+    "3": [
+     "10:00",
+     "18:00"
+    ],
+    "4": [
+     "10:00",
+     "18:00"
+    ],
+    "5": [
+     "10:00",
+     "18:00"
+    ],
+    "6": [
+     "10:00",
+     "16:00"
+    ]
+   },
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "ES Hoje",
+    "url": "https://eshoje.com.br/?p=911725"
+   }
+  },
+  {
+   "id": "expo-o-jarro-de-sua-qabisseira-de-qama",
+   "tipo": "exposicao",
+   "titulo": "O Jarro de Sua Qabisseira de Qama",
+   "detalhe": "Elpídio Malaquias e Vilar",
+   "lugar": "maes",
+   "ate": "2027-01-08",
+   "horarios": {
+    "0": [
+     "10:00",
+     "16:00"
+    ],
+    "2": [
+     "10:00",
+     "18:00"
+    ],
+    "3": [
+     "10:00",
+     "18:00"
+    ],
+    "4": [
+     "10:00",
+     "18:00"
+    ],
+    "5": [
+     "10:00",
+     "18:00"
+    ],
+    "6": [
+     "10:00",
+     "16:00"
+    ]
+   },
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "ES Hoje",
+    "url": "https://eshoje.com.br/entretenimento/cultura/2026/12/maes-celebra-28-anos-com-retrospectiva-de-sua-trajetoria-e-ativacao-da-memoria-institucional/"
+   }
+  },
+  {
+   "id": "expo-eu-sou-porque-somos",
+   "tipo": "exposicao",
+   "titulo": "Eu Sou Porque Somos",
+   "detalhe": "Várias gerações da arte capixaba",
+   "lugar": "cais-das-artes",
+   "ate": "2027-03-28",
+   "horarios": {
+    "0": [
+     "10:00",
+     "18:00"
+    ],
+    "4": [
+     "10:00",
+     "18:00"
+    ],
+    "5": [
+     "10:00",
+     "18:00"
+    ],
+    "6": [
+     "10:00",
+     "18:00"
+    ]
+   },
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Governo do ES",
+    "url": "https://www.es.gov.br/eu-sou-porque-somos-nova-exposicao-no-cais-das-artes-reune-57-artistas-e-diferentes-geracoes-da-producao-visual-capixaba"
+   }
+  },
+  {
+   "id": "expo-trama-capixaba",
+   "tipo": "exposicao",
+   "titulo": "Trama Capixaba",
+   "detalhe": "30 histórias de vida sobre a cultura do Espírito Santo",
+   "lugar": "cais-das-artes",
+   "ate": "2027-11-05",
+   "horarios": {
+    "0": [
+     "10:00",
+     "18:00"
+    ],
+    "4": [
+     "10:00",
+     "18:00"
+    ],
+    "5": [
+     "10:00",
+     "18:00"
+    ],
+    "6": [
+     "10:00",
+     "18:00"
+    ]
+   },
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Folha Vitória",
+    "url": "https://www.folhavitoria.com.br/cultura/agenda-cultural/festival-de-rap-musical-natalino-e-samba-e-mais-atracoes-para-curtir-no-fim-de-semana-do-es/"
+   }
+  },
+  {
+   "id": "expo-insurgencias-indigenas-memoria-e-resiste",
+   "tipo": "exposicao",
+   "titulo": "Insurgências Indígenas: Memória e Resistência",
+   "detalhe": "Artistas indígenas contemporâneos",
+   "lugar": "cais-das-artes",
+   "ate": "2027-03-28",
+   "horarios": {
+    "0": [
+     "10:00",
+     "18:00"
+    ],
+    "4": [
+     "10:00",
+     "18:00"
+    ],
+    "5": [
+     "10:00",
+     "18:00"
+    ],
+    "6": [
+     "10:00",
+     "18:00"
+    ]
+   },
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Folha Vitória",
+    "url": "https://www.folhavitoria.com.br/cultura/agenda-cultural/festival-de-rap-musical-natalino-e-samba-e-mais-atracoes-para-curtir-no-fim-de-semana-do-es/"
+   }
+  },
+  {
+   "id": "expo-36-bienal-de-sao-paulo-itinerante",
+   "tipo": "exposicao",
+   "titulo": "36ª Bienal de São Paulo, itinerante",
+   "detalhe": "Nem todo viandante anda estradas: obras de 14 artistas",
+   "lugar": "cais-das-artes",
+   "ate": "2027-03-28",
+   "horarios": {
+    "0": [
+     "10:00",
+     "18:00"
+    ],
+    "4": [
+     "10:00",
+     "18:00"
+    ],
+    "5": [
+     "10:00",
+     "18:00"
+    ],
+    "6": [
+     "10:00",
+     "18:00"
+    ]
+   },
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Folha Vitória",
+    "url": "https://www.folhavitoria.com.br/cultura/agenda-cultural/festival-de-rap-musical-natalino-e-samba-e-mais-atracoes-para-curtir-no-fim-de-semana-do-es/"
+   }
+  },
+  {
+   "id": "expo-jardins-do-afeto",
+   "tipo": "exposicao",
+   "titulo": "Jardins do Afeto",
+   "detalhe": "Ângela Gomes",
+   "lugar": "palacio-anchieta",
+   "ate": "2027-02-17",
+   "horarios": {
+    "0": [
+     "09:00",
+     "16:00"
+    ],
+    "2": [
+     "09:00",
+     "17:00"
+    ],
+    "3": [
+     "09:00",
+     "17:00"
+    ],
+    "4": [
+     "09:00",
+     "17:00"
+    ],
+    "5": [
+     "09:00",
+     "17:00"
+    ],
+    "6": [
+     "09:00",
+     "16:00"
+    ]
+   },
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Cena Capixaba",
+    "url": "https://cenacapixaba.com.br/2026/12/mostra-de-angela-gomes-oferece-visita-acessivel-neste-sabado-em-vitoria/"
+   }
+  },
+  {
+   "id": "expo-mostra-turmalina-mulheres-negras-na-foto",
+   "tipo": "exposicao",
+   "titulo": "Mostra Turmalina: Mulheres Negras na Fotografia",
+   "detalhe": "Obras de 12 artistas",
+   "lugar": "mucane",
+   "ate": "2026-12-22",
+   "horarios": null,
+   "horarioTexto": "Das 12h às 17h",
+   "preco": {
+    "gratis": null,
+    "texto": "Preço não informado"
+   },
+   "aviso": "A fonte diz o horário, mas não os dias. Confirme com o museu: (27) 99873-4596.",
+   "fonte": {
+    "nome": "Folha Vitória",
+    "url": "https://www.folhavitoria.com.br/cultura/agenda-cultural/festival-de-rap-musical-natalino-e-samba-e-mais-atracoes-para-curtir-no-fim-de-semana-do-es/"
+   }
+  },
+  {
+   "id": "expo-museu-do-santuario-de-anchieta",
+   "tipo": "exposicao",
+   "titulo": "Museu do Santuário de Anchieta",
+   "detalhe": "Fecha das 12h às 13h. A igreja abre todo dia, das 8h às 17h, de graça",
+   "lugar": "santuario-de-anchieta",
+   "ate": null,
+   "horarios": {
+    "0": [
+     "09:00",
+     "17:00"
+    ],
+    "2": [
+     "09:00",
+     "17:00"
+    ],
+    "3": [
+     "09:00",
+     "17:00"
+    ],
+    "4": [
+     "09:00",
+     "17:00"
+    ],
+    "5": [
+     "09:00",
+     "17:00"
+    ],
+    "6": [
+     "09:00",
+     "17:00"
+    ]
+   },
+   "preco": {
+    "gratis": false,
+    "texto": "R$ 6"
+   },
+   "fonte": {
+    "nome": "A Gazeta, abr/2026",
+    "url": "https://www.agazeta.com.br/hz/turismo/anchieta-em-um-dia-roteiro-de-bate-volta-saindo-de-vitoria-0426"
+   }
+  },
+  {
+   "id": "expo-a-era-da-imagem-analogica",
+   "tipo": "exposicao",
+   "titulo": "A Era da Imagem Analógica",
+   "detalhe": "Exposição itinerante",
+   "lugar": "sesc-sao-mateus",
+   "ate": "2026-12-15",
+   "horarios": {
+    "1": [
+     "08:00",
+     "17:00"
+    ],
+    "2": [
+     "08:00",
+     "17:00"
+    ],
+    "3": [
+     "08:00",
+     "17:00"
+    ],
+    "4": [
+     "08:00",
+     "17:00"
+    ],
+    "5": [
+     "08:00",
+     "17:00"
+    ]
+   },
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Sesc ES",
+    "url": "https://sesc-es.com.br/evento/exposicao-a-era-da-imagem-analogica-itinerante/"
+   }
+  },
+  {
+   "id": "expo-museu-da-historia-da-moto",
+   "tipo": "exposicao",
+   "titulo": "Museu da História da Moto",
+   "detalhe": "Acervo itinerante de motocicletas",
+   "lugar": "shopping-praia-da-costa",
+   "ate": "2026-12-31",
+   "horarios": null,
+   "horarioTexto": "No horário do shopping",
+   "preco": {
+    "gratis": false,
+    "texto": "R$ 25 a R$ 50"
+   },
+   "fonte": {
+    "nome": "Sympla",
+    "url": "https://www.sympla.com.br/evento/entrada-comum/3653983"
+   }
+  }
+ ],
+ "rotinas": [
+  {
+   "id": "rotina-samba-no-mar-e-terra",
+   "dias": [
+    1
+   ],
+   "tipo": "samba",
+   "lugar": "mar-e-terra",
+   "titulo": "Samba no Mar e Terra",
+   "hora": "19:30",
+   "preco": {
+    "gratis": null,
+    "texto": "Entrada varia conforme o dia"
+   },
+   "fonte": {
+    "nome": "A Gazeta, dez/2025",
+    "url": "https://www.agazeta.com.br/hz/cultura/onde-tem-samba-na-grande-vitoria--saiba-onde-curtir-1225"
+   }
+  },
+  {
+   "id": "rotina-samba-e-resenha",
+   "dias": [
+    1
+   ],
+   "tipo": "samba",
+   "lugar": "samba-e-resenha",
+   "titulo": "Samba e Resenha",
+   "hora": "19:00",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Instagram @sambaeresenhaofc",
+    "url": "https://www.instagram.com/sambaeresenhaofc/"
+   }
+  },
+  {
+   "id": "rotina-cola-que-e-sucesso",
+   "dias": [
+    2
+   ],
+   "tipo": "samba",
+   "lugar": "cola-que-e-sucesso",
+   "titulo": "Cola que é Sucesso",
+   "hora": "19:00",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "A Gazeta, dez/2025",
+    "url": "https://www.agazeta.com.br/hz/cultura/onde-tem-samba-na-grande-vitoria--saiba-onde-curtir-1225"
+   }
+  },
+  {
+   "id": "rotina-terca-original",
+   "dias": [
+    2
+   ],
+   "tipo": "samba",
+   "lugar": "bar-do-gordao",
+   "titulo": "Terça Original",
+   "hora": "19:30",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "A Gazeta, dez/2025",
+    "url": "https://www.agazeta.com.br/hz/cultura/onde-tem-samba-na-grande-vitoria--saiba-onde-curtir-1225"
+   }
+  },
+  {
+   "id": "rotina-samba-no-migue",
+   "dias": [
+    2,
+    5,
+    0
+   ],
+   "tipo": "samba",
+   "lugar": "migue-botequim",
+   "titulo": "Samba no Migué",
+   "hora": "18:00",
+   "preco": {
+    "gratis": null,
+    "texto": "Entrada varia conforme o dia"
+   },
+   "fonte": {
+    "nome": "A Gazeta, dez/2025",
+    "url": "https://www.agazeta.com.br/hz/cultura/onde-tem-samba-na-grande-vitoria--saiba-onde-curtir-1225"
+   }
+  },
+  {
+   "id": "rotina-resenha-do-jaca",
+   "dias": [
+    3
+   ],
+   "tipo": "samba",
+   "lugar": "novo-imperio",
+   "titulo": "Resenha do Jaca",
+   "hora": "18:00",
+   "preco": {
+    "gratis": null,
+    "texto": "Entrada varia conforme o dia"
+   },
+   "fonte": {
+    "nome": "A Gazeta, dez/2025",
+    "url": "https://www.agazeta.com.br/hz/cultura/onde-tem-samba-na-grande-vitoria--saiba-onde-curtir-1225"
+   }
+  },
+  {
+   "id": "rotina-noite-na-casa-de-bamba",
+   "dias": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tipo": "samba",
+   "lugar": "casa-de-bamba",
+   "titulo": "Noite na Casa de Bamba",
+   "hora": "18:00",
+   "preco": {
+    "gratis": false,
+    "texto": "Com couvert"
+   },
+   "fonte": {
+    "nome": "Instagram @casadebambavix",
+    "url": "https://www.instagram.com/casadebambavix/"
+   },
+   "exceto": [
+    "2026-12-19"
+   ],
+   "detalhe": "Música brasileira ao vivo, até a meia-noite",
+   "aviso": "Cada noite tem um artista. Veja quem toca no Instagram da casa."
+  },
+  {
+   "id": "rotina-pagode-no-gordinho-qui-sex",
+   "dias": [
+    4,
+    5
+   ],
+   "tipo": "samba",
+   "lugar": "gordinho-praia-do-canto",
+   "titulo": "Pagode no Gordinho",
+   "hora": "21:00",
+   "preco": {
+    "gratis": false,
+    "texto": "R$ 30 a R$ 60"
+   },
+   "fonte": {
+    "nome": "Instagram @gordinhopraiadocanto",
+    "url": "https://www.instagram.com/gordinhopraiadocanto/"
+   },
+   "detalhe": "Para maiores de 18"
+  },
+  {
+   "id": "rotina-pagode-no-gordinho-sab-dom",
+   "dias": [
+    6,
+    0
+   ],
+   "tipo": "samba",
+   "lugar": "gordinho-praia-do-canto",
+   "titulo": "Pagode no Gordinho",
+   "hora": "20:00",
+   "preco": {
+    "gratis": false,
+    "texto": "R$ 30 a R$ 60"
+   },
+   "fonte": {
+    "nome": "Instagram @gordinhopraiadocanto",
+    "url": "https://www.instagram.com/gordinhopraiadocanto/"
+   },
+   "detalhe": "Para maiores de 18"
+  },
+  {
+   "id": "rotina-samba-no-garrafeiros",
+   "dias": [
+    5
+   ],
+   "tipo": "samba",
+   "lugar": "garrafeiros",
+   "titulo": "Samba no Garrafeiros",
+   "hora": null,
+   "preco": {
+    "gratis": null,
+    "texto": "Entrada varia conforme o dia"
+   },
+   "fonte": {
+    "nome": "A Gazeta, dez/2025",
+    "url": "https://www.agazeta.com.br/hz/cultura/onde-tem-samba-na-grande-vitoria--saiba-onde-curtir-1225"
+   },
+   "detalhe": "A casa abre às 17h"
+  },
+  {
+   "id": "rotina-pagode-na-mae-joana-sex",
+   "dias": [
+    5
+   ],
+   "tipo": "samba",
+   "lugar": "mae-joana",
+   "titulo": "Pagode na Mãe Joana",
+   "hora": "18:00",
+   "preco": {
+    "gratis": false,
+    "texto": "Com couvert"
+   },
+   "fonte": {
+    "nome": "Instagram @maejoanabotequim",
+    "url": "https://www.instagram.com/maejoanabotequim/"
+   },
+   "detalhe": "Para maiores de 18"
+  },
+  {
+   "id": "rotina-pagode-na-mae-joana-sab",
+   "dias": [
+    6
+   ],
+   "tipo": "samba",
+   "lugar": "mae-joana",
+   "titulo": "Pagode na Mãe Joana",
+   "hora": "17:00",
+   "preco": {
+    "gratis": false,
+    "texto": "Com couvert"
+   },
+   "fonte": {
+    "nome": "Instagram @maejoanabotequim",
+    "url": "https://www.instagram.com/maejoanabotequim/"
+   },
+   "detalhe": "Para maiores de 18"
+  },
+  {
+   "id": "rotina-samba-no-bar-dos-coroas",
+   "dias": [
+    5
+   ],
+   "tipo": "samba",
+   "lugar": "bar-dos-coroas",
+   "titulo": "Samba no Bar dos Coroas",
+   "hora": "15:00",
+   "preco": {
+    "gratis": null,
+    "texto": "Entrada varia conforme o dia"
+   },
+   "fonte": {
+    "nome": "A Gazeta, dez/2025",
+    "url": "https://www.agazeta.com.br/hz/cultura/onde-tem-samba-na-grande-vitoria--saiba-onde-curtir-1225"
+   }
+  },
+  {
+   "id": "rotina-samba-no-gordinho-sambao",
+   "dias": [
+    5,
+    6
+   ],
+   "tipo": "samba",
+   "lugar": "gordinho-sambao",
+   "titulo": "Samba no Gordinho Sambão",
+   "hora": null,
+   "preco": {
+    "gratis": null,
+    "texto": "Entrada varia conforme o dia"
+   },
+   "fonte": {
+    "nome": "Instagram @gordinhosambao",
+    "url": "https://www.instagram.com/gordinhosambao/"
+   }
+  },
+  {
+   "id": "rotina-samba-da-xepa",
+   "dias": [
+    6
+   ],
+   "tipo": "samba",
+   "lugar": "bar-do-nei",
+   "titulo": "Samba da Xepa",
+   "hora": "13:00",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Instagram @bardonei3",
+    "url": "https://www.instagram.com/bardonei3/"
+   }
+  },
+  {
+   "id": "rotina-samba-no-bar-da-zilda",
+   "dias": [
+    6,
+    0
+   ],
+   "tipo": "samba",
+   "lugar": "bar-da-zilda",
+   "titulo": "Samba no Bar da Zilda",
+   "hora": "21:00",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Instagram @bardazilda",
+    "url": "https://www.instagram.com/bardazilda/reel/DUvMhx7ikbF/"
+   }
+  },
+  {
+   "id": "rotina-samba-no-defume-s",
+   "dias": [
+    0
+   ],
+   "tipo": "samba",
+   "lugar": "defumes",
+   "titulo": "Samba no Defume's",
+   "hora": "12:00",
+   "preco": {
+    "gratis": null,
+    "texto": "Entrada varia conforme o dia"
+   },
+   "fonte": {
+    "nome": "A Gazeta, dez/2025",
+    "url": "https://www.agazeta.com.br/hz/cultura/onde-tem-samba-na-grande-vitoria--saiba-onde-curtir-1225"
+   }
+  },
+  {
+   "id": "rotina-samba-no-bar-do-paulista",
+   "dias": [
+    0
+   ],
+   "tipo": "samba",
+   "lugar": "bar-do-paulista",
+   "titulo": "Samba no Bar do Paulista",
+   "hora": "15:00",
+   "preco": {
+    "gratis": null,
+    "texto": "Entrada varia conforme o dia"
+   },
+   "fonte": {
+    "nome": "A Gazeta, dez/2025",
+    "url": "https://www.agazeta.com.br/hz/cultura/onde-tem-samba-na-grande-vitoria--saiba-onde-curtir-1225"
+   }
+  },
+  {
+   "id": "rotina-batalha-do-estacionamento",
+   "dias": [
+    1
+   ],
+   "tipo": "rima",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "lugar": "horto-de-maruipe",
+   "titulo": "Batalha do Estacionamento",
+   "hora": "19:00",
+   "fonte": {
+    "nome": "Instagram @batalhadoestacionamento",
+    "url": "https://www.instagram.com/batalhadoestacionamento/"
+   },
+   "exceto": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "id": "rotina-batalha-da-navalha",
+   "dias": [
+    2
+   ],
+   "tipo": "rima",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "lugar": "praca-de-itaciba",
+   "titulo": "Batalha da Navalha",
+   "hora": "19:30",
+   "fonte": {
+    "nome": "Instagram @batalhadanavalha",
+    "url": "https://www.instagram.com/batalhadanavalha/"
+   }
+  },
+  {
+   "id": "rotina-batalha-da-colina",
+   "dias": [
+    3
+   ],
+   "tipo": "rima",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "lugar": "praca-colina",
+   "titulo": "Batalha da Colina",
+   "hora": "19:30",
+   "fonte": {
+    "nome": "Instagram @batalhadacolina",
+    "url": "https://www.instagram.com/batalhadacolina/"
+   },
+   "aviso": "O perfil diz quarta, 19h30; A Tribuna publicou terça, 19h. Confirme no Instagram antes de ir."
+  },
+  {
+   "id": "rotina-batalha-da-regiao",
+   "dias": [
+    6
+   ],
+   "tipo": "rima",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "lugar": "praca-da-paz-carloni",
+   "titulo": "Batalha da Região",
+   "hora": "18:30",
+   "fonte": {
+    "nome": "Instagram @batalhadaregiao",
+    "url": "https://www.instagram.com/batalhadaregiao/"
+   }
+  },
+  {
+   "id": "rotina-batalha-do-n9v",
+   "dias": [
+    3
+   ],
+   "tipo": "rima",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "lugar": "ilha-do-principe",
+   "titulo": "Batalha do N9V",
+   "hora": "19:00",
+   "fonte": {
+    "nome": "Instagram @batalhadon9v",
+    "url": "https://www.instagram.com/batalhadon9v/"
+   },
+   "pausa": "Em recesso: a última de 2026 foi em 6/12. A volta em 2027 ainda não tem data."
+  },
+  {
+   "id": "rotina-batalha-do-atlantica-atl",
+   "dias": [
+    5
+   ],
+   "tipo": "rima",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "lugar": "atlantica-parque",
+   "titulo": "Batalha do Atlântica (ATL)",
+   "hora": "19:00",
+   "fonte": {
+    "nome": "Instagram @bdatlantica",
+    "url": "https://www.instagram.com/bdatlantica/p/Dg1Sng1G7PA/"
+   },
+   "pausa": "Em recesso: a temporada 2026 fechou em 11/12. A volta em 2027 ainda não tem data."
+  },
+  {
+   "id": "rotina-batalha-da-orla",
+   "dias": [
+    6
+   ],
+   "tipo": "rima",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "lugar": "praca-encontro-das-aguas",
+   "titulo": "Batalha da Orla",
+   "hora": null,
+   "fonte": {
+    "nome": "Instagram @batalhadaorla.es",
+    "url": "https://www.instagram.com/batalhadaorla.es/"
+   },
+   "pausa": "Em recesso: o perfil promete novidades para 2027."
+  },
+  {
+   "id": "rotina-batalha-do-castelo",
+   "dias": [
+    5
+   ],
+   "tipo": "rima",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "lugar": "praca-castelo-branco",
+   "titulo": "Batalha do Castelo",
+   "hora": "19:30",
+   "fonte": {
+    "nome": "Instagram @batalhadocastelo_",
+    "url": "https://www.instagram.com/batalhadocastelo_/"
+   },
+   "pausa": "Sem data marcada: em 7/12 o perfil avisou que logo teria novidades."
+  },
+  {
+   "id": "rotina-batalha-yin-yang",
+   "dias": [
+    6
+   ],
+   "tipo": "rima",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "lugar": "praca-do-ifes",
+   "titulo": "Batalha Yin Yang",
+   "hora": "19:30",
+   "fonte": {
+    "nome": "Instagram @batalhadayinyang",
+    "url": "https://www.instagram.com/batalhadayinyang/"
+   },
+   "pausa": "Sem data marcada: o perfil não posta desde 19/9."
+  },
+  {
+   "id": "rotina-batalha-do-nb",
+   "dias": [
+    0
+   ],
+   "tipo": "rima",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "lugar": "praca-nova-bethania",
+   "titulo": "Batalha do NB",
+   "hora": "19:00",
+   "fonte": {
+    "nome": "Instagram @batalhadonboficial",
+    "url": "https://www.instagram.com/batalhadonboficial/"
+   },
+   "pausa": "Sem data marcada: era um domingo sim, outro não, e o último post é de julho de 2026."
+  },
+  {
+   "id": "rotina-batalha-do-f",
+   "dias": [],
+   "tipo": "rima",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "lugar": "flexal-2",
+   "titulo": "Batalha do F",
+   "hora": null,
+   "fonte": {
+    "nome": "Instagram @batalhadof",
+    "url": "https://www.instagram.com/batalhadof/"
+   },
+   "pausa": "Sem data marcada no perfil."
+  },
+  {
+   "id": "rotina-batalha-da-claro",
+   "dias": [],
+   "tipo": "rima",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "lugar": "pista-colatina-velha",
+   "titulo": "Batalha da Clarô",
+   "hora": null,
+   "fonte": {
+    "nome": "Instagram @batalhadaclaro_",
+    "url": "https://www.instagram.com/batalhadaclaro_/"
+   },
+   "pausa": "Sem data marcada no perfil."
+  },
+  {
+   "id": "rotina-linha-de-mc-s",
+   "dias": [],
+   "tipo": "rima",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "lugar": "praca-22-de-agosto",
+   "titulo": "Linha de MC's",
+   "hora": null,
+   "fonte": {
+    "nome": "Instagram @linhademcs",
+    "url": "https://www.instagram.com/linhademcs/"
+   },
+   "pausa": "Sem data marcada: o perfil não posta desde fevereiro de 2025."
+  },
+  {
+   "id": "rotina-batalha-do-guarapari",
+   "dias": [],
+   "tipo": "rima",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "lugar": "galpao-agua-quente",
+   "titulo": "Batalha do Guarapari",
+   "hora": null,
+   "fonte": {
+    "nome": "Instagram @bdgoficial_",
+    "url": "https://www.instagram.com/bdgoficial_/"
+   },
+   "pausa": "Sem data marcada: o último post é de julho de 2026."
+  },
+  {
+   "id": "rotina-feira-capixaba-do-vinil",
+   "dias": [
+    6
+   ],
+   "tipo": "feira",
+   "lugar": "masterplace",
+   "titulo": "Feira Capixaba do Vinil",
+   "semanas": [
+    -1
+   ],
+   "hora": "10:00",
+   "fim": "17:00",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Instagram @feiracapixabadovinil",
+    "url": "https://www.instagram.com/feiracapixabadovinil/"
+   },
+   "exceto": [
+    "2026-12-26"
+   ]
+  },
+  {
+   "id": "rotina-feira-de-antiguidades-da-praca-getulio-vargas",
+   "dias": [
+    6
+   ],
+   "tipo": "feira",
+   "lugar": "praca-getulio-vargas",
+   "titulo": "Feira de Antiguidades da Praça Getúlio Vargas",
+   "semanas": [
+    3
+   ],
+   "hora": "09:00",
+   "fim": "16:00",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Jornal do ES",
+    "url": "https://jornaldoes.com.br/amantes-de-antiguidades-tem-encontro-marcado-neste-sabado-na-praca-getulio-vargas/"
+   }
+  },
+  {
+   "id": "rotina-feira-de-antiguidades-da-rua-da-lama",
+   "dias": [
+    6
+   ],
+   "tipo": "feira",
+   "lugar": "rua-da-lama",
+   "titulo": "Feira de Antiguidades da Rua da Lama",
+   "semanas": [
+    1
+   ],
+   "hora": "09:00",
+   "fim": "16:00",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Prefeitura de Vitória",
+    "url": "https://www.vitoria.es.gov.br/noticias/feira-de-antiguidades-da-rua-da-lama-celebra-tres-anos-com-programacao-especial-neste-sabado-5-57901"
+   }
+  },
+  {
+   "id": "rotina-artes-na-praca",
+   "dias": [
+    6,
+    0
+   ],
+   "tipo": "feira",
+   "lugar": "praca-dos-namorados",
+   "titulo": "Artes na Praça",
+   "hora": "18:00",
+   "fim": "22:00",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "detalhe": "Artesanato, cerca de 200 expositores",
+   "fonte": {
+    "nome": "Prefeitura de Vitória",
+    "url": "https://vitoria.es.gov.br/semc/artes-na-praca"
+   }
+  },
+  {
+   "id": "rotina-jogada-de-mestre",
+   "dias": [
+    5
+   ],
+   "tipo": "feira",
+   "lugar": "shopping-mestre-alvaro",
+   "titulo": "Jogada de Mestre",
+   "hora": "18:00",
+   "fim": "22:00",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "detalhe": "Jogos de tabuleiro e RPG, piso L2",
+   "fonte": {
+    "nome": "Tempo Novo",
+    "url": "https://www.portaltemponovo.com.br/serra-tera-encontros-fixos-de-jogos-de-tabuleiro-e-rpg/"
+   }
+  },
+  {
+   "id": "rotina-lance-de-mestre",
+   "dias": [
+    2
+   ],
+   "tipo": "feira",
+   "lugar": "shopping-mestre-alvaro",
+   "titulo": "Lance de Mestre",
+   "hora": "18:00",
+   "preco": {
+    "gratis": null,
+    "texto": "Preço não informado"
+   },
+   "detalhe": "Encontro de xadrez, piso L2",
+   "fonte": {
+    "nome": "Instagram @dungeoncapixaba",
+    "url": "https://www.instagram.com/dungeoncapixaba/p/DguebpKOD5B/"
+   }
+  },
+  {
+   "id": "rotina-baile-charme-do-mucane",
+   "dias": [
+    5
+   ],
+   "lugar": "mucane",
+   "titulo": "Baile Charme do Mucane",
+   "tipo": "festa",
+   "semanas": [
+    2
+   ],
+   "hora": "18:00",
+   "fim": "23:00",
+   "preco": {
+    "gratis": true,
+    "texto": "Grátis"
+   },
+   "fonte": {
+    "nome": "Folha Vitória",
+    "url": "https://www.folhavitoria.com.br/cultura/agenda-cultural/festival-de-rap-musical-natalino-e-samba-e-mais-atracoes-para-curtir-no-fim-de-semana-do-es/"
+   },
+   "pausa": "Em recesso: a temporada 2026 fechou em 11/12. As datas de 2027 ainda não saíram."
+  },
+  {
+   "id": "rotina-natal-iluminado-vila-de-natal",
+   "dias": [],
+   "lugar": "vila-de-natal-anchieta",
+   "titulo": "Natal Iluminado: Vila de Natal",
+   "tipo": "festa",
+   "hora": "18:30",
+   "fim": "22:30",
+   "preco": {
+    "gratis": null,
+    "texto": "Preço não informado"
+   },
+   "detalhe": "Casa do Papai Noel e brinquedos",
+   "fonte": {
+    "nome": "Instagram @anchietaturismo",
+    "url": "https://www.instagram.com/anchietaturismo/p/DgfYHGchU9c/"
+   },
+   "datas": [
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-23",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
+   ],
+   "aviso": "Não funciona em dia de chuva."
+  }
+ ]
+}

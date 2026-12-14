@@ -1,0 +1,29 @@
+{
+  "name": "agenda-es",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Mapa ilustrado dos eventos culturais do Espírito Santo",
+  "scripts": {
+    "dev": "node ferramentas/servidor.js",
+    "coletar": "node ferramentas/coletar-sympla.js",
+    "fotos": "node ferramentas/preparar-fotos.js",
+    "dados": "node ferramentas/montar-dados.js",
+    "mapa:baixar": "node ferramentas/baixar-relevo.js && node ferramentas/baixar-rios.js",
+    "mapa": "node ferramentas/desenhar-mapa.js",
+    "bibliotecas": "node ferramentas/copiar-bibliotecas.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@fontsource/alegreya-sans": "5.3.1",
+    "@fontsource/londrina-solid": "5.3.1",
+    "@turf/turf": "7.5.1",
+    "d3-contour": "4.0.2",
+    "sharp": "0.35.6"
+  },
+  "dependencies": {
+    "maplibre-gl": "5.24.1"
+  }
+}

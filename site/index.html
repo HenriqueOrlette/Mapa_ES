@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="pt-BR" data-vista="programacao" data-modo="mapa">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mastro: agenda cultural do Espírito Santo</title>
+  <meta name="description" content="Shows, batalhas de rima, feiras, teatro, cinema, exposições e rodas de samba do Espírito Santo num mapa ilustrado. Procure pelo mapa, pelo dia, pela cidade ou pelo nome.">
+  <link rel="canonical" href="https://henriqueorlette.github.io/Mapa_ES/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Mastro: agenda cultural do Espírito Santo">
+  <meta property="og:description" content="Onde tem mastro, tem festa no ES. Shows, batalhas, feiras, teatro e samba num mapa ilustrado.">
+  <meta property="og:url" content="https://henriqueorlette.github.io/Mapa_ES/">
+  <meta property="og:image" content="https://henriqueorlette.github.io/Mapa_ES/previa.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#3795c8">
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
+  <link rel="preload" href="fontes/londrina-900.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fontes/alegreya-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="estilo.css">
+  <script src="vendor/maplibre-gl.js" defer></script>
+  <script src="js/app.js" type="module"></script>
+</head>
+<body>
+  <a class="pular" href="#painel">Pular o mapa e ir para a programação</a>
+
+  <main class="palco">
+    <div class="palco__mapa">
+      <div id="mapa"></div>
+      <div class="ferramentas">
+        <button type="button" class="flutuante" id="ver-estado" hidden><i data-icone="estado"></i>Ver o estado</button>
+        <button type="button" class="flutuante perto" id="perto"><i data-icone="perto"></i><span>Perto de mim</span></button>
+        <div class="zoom" role="group" aria-label="Aproximar e afastar">
+          <button type="button" id="aproximar" aria-label="Aproximar o mapa"><i data-icone="mais"></i></button>
+          <button type="button" id="afastar" aria-label="Afastar o mapa"><i data-icone="menos"></i></button>
+        </div>
+      </div>
+    </div>
+
+    <aside class="painel" id="painel" aria-label="Programação" tabindex="-1">
+      <header class="marca">
+        <svg class="marca__mastro" viewBox="0 0 64 98" width="46" height="70" aria-hidden="true">
+          <path d="M32 9V94" stroke="#14304d" stroke-width="4.4" stroke-linecap="round"/>
+          <circle cx="32" cy="7" r="5.6" fill="#e2583e"/>
+          <path d="M8 19C4 27 11 33 7 43" fill="none" stroke="#3795c8" stroke-width="3.4" stroke-linecap="round"/>
+          <path d="M56 19C60 27 53 33 57 43" fill="none" stroke="#f48fb1" stroke-width="3.4" stroke-linecap="round"/>
+          <path d="M11 18H53V66L32 56L11 66Z" fill="#ffc93c"/>
+          <path d="M43 18H53V66L43 61.2Z" fill="#f0ab1f"/>
+          <path d="M7 18H57" stroke="#14304d" stroke-width="4.4" stroke-linecap="round"/>
+          <circle cx="32" cy="37" r="7.5" fill="#e2583e"/>
+        </svg>
+        <div class="marca__texto">
+          <h1 class="marca__nome">Mastro</h1>
+          <p class="marca__lema">Onde tem mastro, tem festa no ES</p>
+        </div>
+        <button type="button" class="botao" id="trocar-modo"></button>
+        <div class="busca" role="search">
+          <i data-icone="busca"></i>
+          <input type="search" id="busca" aria-label="Buscar na agenda" placeholder="Lugar, artista ou estilo" autocomplete="off" spellcheck="false" enterkeyhint="search">
+          <button type="button" id="limpar-busca" aria-label="Limpar a busca" hidden><i data-icone="fechar"></i></button>
+        </div>
+      </header>
+
+      <button type="button" class="puxador" id="puxador" aria-controls="rolagem"><span></span></button>
+
+      <div class="rolagem" id="rolagem">
+        <div id="vista-da-agenda">
+          <div class="filtros">
+            <div class="filtros__topo">
+              <div class="abas" role="group" aria-label="O que mostrar">
+                <button type="button" data-vista="programacao" aria-pressed="true">Programação <small id="total-programacao"></small></button>
+                <button type="button" data-vista="lugares" aria-pressed="false">Lugares <small id="total-lugares"></small></button>
+              </div>
+              <select class="cidade" id="cidade" aria-label="Cidade" autocomplete="off">
+                <option value="">Todo o ES</option>
+              </select>
+            </div>
+            <div class="quando">
+              <fieldset class="periodos" id="periodos">
+                <legend class="so-leitor">Quando</legend>
+                <label><input type="radio" name="periodo" value="hoje" autocomplete="off"><span>Hoje</span></label>
+                <label><input type="radio" name="periodo" value="fds" autocomplete="off"><span>Fim de semana</span></label>
+                <label><input type="radio" name="periodo" value="semana" autocomplete="off" checked><span>7 dias</span></label>
+                <label><input type="radio" name="periodo" value="tudo" autocomplete="off"><span>Tudo</span></label>
+              </fieldset>
+              <button type="button" class="escolher-dia" id="abrir-calendario" aria-label="Escolher um dia" aria-expanded="false" aria-controls="calendario"><i data-icone="data"></i><span>Dia</span></button>
+            </div>
+            <div class="calendario" id="calendario" hidden></div>
+            <div class="tipos" id="tipos" role="group" aria-label="Tipo de programa"></div>
+          </div>
+          <div class="resumo">
+            <p id="resumo" aria-live="polite"></p>
+            <label class="chave"><input type="checkbox" id="so-gratis" autocomplete="off"><span class="chave__trilho"></span>Só grátis</label>
+            <button type="button" class="botao perto" id="perto-na-lista" aria-pressed="false"><i data-icone="perto"></i>Perto de mim</button>
+          </div>
+          <div id="lista"></div>
+          <footer class="rodape">
+            <p id="coleta"></p>
+            <details>
+              <summary>De onde vem a programação</summary>
+              <p>Sesc ES e Lets.events, Secretaria da Cultura (Theatro Carlos Gomes), Mapa Cultural do ES, Sympla, Meaple, prefeituras, museus e a imprensa capixaba. Batalhas de rima, feiras e encontros vêm do Instagram de quem organiza. Cada programa mostra a sua fonte.</p>
+              <p>Rodas de samba, batalhas e feiras são rotina, não ingresso comprado: confirme antes de ir. Nos dias 24, 25 e 31 de dezembro e 1º de janeiro, rotinas e museus só aparecem quando a data foi confirmada.</p>
+              <p>O mapa foi desenhado sobre o contorno do IBGE e o relevo real do estado. As ruas são do OpenStreetMap, servidas pelo OpenFreeMap.</p>
+            </details>
+            <details>
+              <summary>Quem fez as fotos</summary>
+              <p>São fotos com licença livre, do Wikimedia Commons, recortadas para caber aqui. “Nos arredores” quer dizer que a foto mostra a vizinhança, não o lugar.</p>
+              <ul id="creditos"></ul>
+            </details>
+          </footer>
+        </div>
+        <div id="pagina-do-lugar" hidden></div>
+      </div>
+    </aside>
+
+    <button type="button" class="flutuante" id="ver-mapa"><i data-icone="mapa"></i>Ver o mapa</button>
+    <p id="recado" class="recado" role="status"></p>
+  </main>
+
+  <noscript><p class="recado visivel">Este mapa precisa de JavaScript para funcionar.</p></noscript>
+</body>
+</html>
